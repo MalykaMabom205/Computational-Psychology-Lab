@@ -1,0 +1,5 @@
+scenario,denominator,lower_positive_n,upper_positive_n,lower_pct_unweighted,upper_pct_unweighted
+complete PHQ-9 only,5068,459,459,9.056827150749802,9.056827150749802
+at least one valid item; partial bounds,5093,461,470,9.05163950520322,9.228352640879638
+all adult MEC; partial + missing bounds,5533,461,910,8.331827218507138,16.446773902042292
+complete outcome and default predictors,4380,381,381,8.698630136986301,8.698630136986301
