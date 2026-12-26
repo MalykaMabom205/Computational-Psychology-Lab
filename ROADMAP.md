@@ -3,7 +3,7 @@ Independent portfolio by Malyka Mabom | 26 December 2026
 
 ## Sequence and status
 1. **B — NHANES 2017–2018 (B01–B08 complete).** B08 user-provided Colab execution verified: four cells, 28 source hashes, resulting report package. Adult depressive-symptom epidemiology, socioeconomic/behavioral correlates and responsible ML.
-2. **A — OCEAN (A01–A02 executed; A03–A08 planned).** A03 statistical EDA; A04 reliability, exploratory factor analysis and held-out confirmatory checks where defensible; A05 clustering and stability versus continuous scores; A06 subgroup robustness and explainability; A07 aggregate educational explorer; A08 research report.
+2. **A — OCEAN (A01–A03 executed; A04–A08 planned).** A02 saved Colab verified; A03 statistical EDA executed with pinned-source and score parity checks; A04 reliability, exploratory factor analysis and held-out confirmatory checks where defensible; A05 clustering and stability versus continuous scores; A06 subgroup robustness and explainability; A07 aggregate educational explorer; A08 research report.
 3. **C — NSCH (C01–C08 planned).** C01 official public-use data/year acquisition and audit; C02 harmonization/SQL with documented survey variables and weights; C03 weighted ADHD/anxiety/depression and healthcare access EDA; C04 weighted regression and missing-data sensitivity; C05 leakage-safe modeling (if defensible); C06 subgroup error, calibration and explainability; C07 aggregate dashboard; C08 report.
 4. **Unified dashboard and portfolio.** Separate dataset tabs, methods, provenance, aggregate results and documented limitations. No participant linkage across independent samples; no cross-dataset causal or individual prediction claims.
 5. **Future expansion (not acquired, approved or started):**
