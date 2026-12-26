@@ -107,4 +107,16 @@ All 14 code cells executed on the verified CDC sources. B05 selected Random Fore
 - [Ablation](reports/nhanes/b06/ablation_metrics.csv) and [disparity gaps](reports/nhanes/b06/disparity_gaps.csv)
 - [Research metadata](reports/nhanes/b06/research_metadata.json)
 
-Run all in a fresh Colab session; restart if package installation requires it. Aggregate ZIP includes safe tables and figures only. B07 not started.
+Run all in a fresh Colab session; restart if package installation requires it. Aggregate ZIP includes safe tables and figures only. B07 verified; see below.
+
+
+### B07 — Interactive aggregate research dashboard (verified)
+
+All five notebook code cells executed, all 21 aggregate source Git blob hashes verified, and all 13 Streamlit AppTest navigation/widget checks passed across seven research sections. The aggregate-only dashboard presents the verified B01–B06 research, with existing suppression intact and no individual predictions or model binaries. Not clinically validated; not a live deployment.
+
+- [B07 Colab notebook](notebooks/nhanes/B07_NHANES_Interactive_Research_Dashboard.ipynb)
+- [Streamlit app](apps/nhanes/app.py)
+- [Setup and deployment instructions](apps/nhanes/README.md)
+- [Automated test results](apps/nhanes/test_results.json)
+
+Run locally from the repository root: `python -m pip install -r apps/nhanes/requirements.txt`, then `streamlit run apps/nhanes/app.py`. Optional Streamlit Community Cloud main file: `apps/nhanes/app.py`. Keep the repository private and use authorized deployment only. B08 not started.
