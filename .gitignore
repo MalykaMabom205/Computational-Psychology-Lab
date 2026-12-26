@@ -12,3 +12,8 @@ computational_psychology_lab/
 .ipynb_checkpoints/
 __pycache__/
 .venv/
+
+nhanes_b02/
+*.sqlite
+*.sqlite3
+*.db
