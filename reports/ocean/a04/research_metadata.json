@@ -1,0 +1,45 @@
+{
+  "stage": "A04",
+  "source_url": "https://openpsychometrics.org/_rawdata/BIG5.zip",
+  "data_sha256": "05c05fbcd9f946a121a71e710db9f580d1a1b0b289521a93c4fe840c61487e0d",
+  "codebook_sha256": "ca4921264d18457e69098c8bfe91f54f56cda75cc09c730f62e1c4c7c2686909",
+  "archive_sha256": "67953298d75d3279d0486e7f4ec0195efc26a9e790b15e511cbcf4551751ba53",
+  "cohort_n": 19718,
+  "discovery_n": 13802,
+  "heldout_n": 5916,
+  "seed": 20261226,
+  "a02_mean_sd_checks": 10,
+  "a02_alpha_checks": 5,
+  "parallel_replicates": 100,
+  "parallel_leading_components": 7,
+  "parallel_basis": "Pearson PCA eigenvalues, independent item permutations, p95",
+  "models": [
+    1,
+    5,
+    7
+  ],
+  "kmo": 0.9090242254442428,
+  "minimum_item_msa": 0.7443850206280852,
+  "bartlett_p_underflow": true,
+  "five_factor_discovery_dominant_correct": 50,
+  "five_factor_heldout_dominant_correct": 50,
+  "min_tucker_congruence": 0.998247650031624,
+  "all_models_converged": true,
+  "no_individual_exports": true,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "limitations": [
+    "same previously explored sample",
+    "ordinal data modeled as interval",
+    "orthogonal rotation",
+    "one-factor omega assumptions",
+    "no formal CFA or invariance",
+    "no external validation"
+  ],
+  "timestamp_utc": "2026-12-26T19:11:15.572431+00:00"
+}
