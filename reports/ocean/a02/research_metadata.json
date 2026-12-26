@@ -1,0 +1,65 @@
+{
+  "stage": "A02",
+  "status": "executed",
+  "source_url": "https://openpsychometrics.org/_rawdata/BIG5.zip",
+  "archive_sha256": "67953298d75d3279d0486e7f4ec0195efc26a9e790b15e511cbcf4551751ba53",
+  "data_sha256": "05c05fbcd9f946a121a71e710db9f580d1a1b0b289521a93c4fe840c61487e0d",
+  "codebook_sha256": "ca4921264d18457e69098c8bfe91f54f56cda75cc09c730f62e1c4c7c2686909",
+  "a01_continuity": "A01 audit count continuity; historical A01 hashes unavailable",
+  "a01_counts": {
+    "records": 19719,
+    "complete": 19718,
+    "zero_missing": 50,
+    "invalid": 0,
+    "exact_duplicate_excess": 0,
+    "constant_complete": 26
+  },
+  "ipip_key_url": "https://ipip.ori.org/New_IPIP-50-item-scale.htm",
+  "ipip_key_snapshot_sha256": "365c0073d079e7ea974a3eba459101da931245741392c17168180f3b039ce0d0",
+  "wording_verified_n": 50,
+  "reverse_items": [
+    "O2",
+    "O4",
+    "O6",
+    "C2",
+    "C4",
+    "C6",
+    "C8",
+    "E2",
+    "E4",
+    "E6",
+    "E8",
+    "E10",
+    "A1",
+    "A3",
+    "A5",
+    "A7",
+    "N2",
+    "N4"
+  ],
+  "policy_primary": "10/10 valid per trait; constants retained",
+  "sensitivity": "at least 8/10; strict excluding 26 constants",
+  "score_range": [
+    1,
+    5
+  ],
+  "neuroticism_direction": "high neuroticism, inverse of emotional stability",
+  "sql_counts": {
+    "respondents": 19719,
+    "items": 50,
+    "responses": 985950,
+    "trait_scores": 98595
+  },
+  "sql_score_discrepancies": 0,
+  "sql_integrity": "ok",
+  "foreign_key_violations": 0,
+  "constraint_tests_passed": 3,
+  "respondent_level_exports": false,
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "sqlite": "3.55.0"
+  },
+  "timestamp_utc": "2026-12-26T09:21:58.419363+00:00"
+}
