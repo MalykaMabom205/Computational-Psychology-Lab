@@ -45,3 +45,14 @@ Convenience-sampled, anonymous online self-reports are not a representative clin
 - [Official NHANES source](https://wwwn.cdc.gov/nchs/nhanes/)
 
 Download the notebook and upload to Colab; Runtime → Run all. The notebook uses pandas, numpy, matplotlib, lxml and Python standard library. It exports aggregate-only audit tables and PNGs. No raw data, person-level scores, or private faculty material are committed. B02 integration/scoring is not started.
+
+### B02 — Integration, PHQ-9 scoring and SQL (verified)
+
+All five source hashes match B01. 9,254 full survey records retained; 5,533 adult MEC records; 5,068 complete PHQ-9 questionnaires; 4,380 complete outcome + conservative default predictors. SQLite integrity and foreign keys passed; independently recomputed SQL scores had zero discrepancies. The score bands and sensitivity outputs are unweighted sample summaries, not national prevalence or diagnoses.
+
+- [B02 Colab notebook](notebooks/nhanes/B02_NHANES_Data_Integration_PHQ9_Scoring_and_SQL.ipynb)
+- [Aggregate audit](reports/nhanes/b02/audit_summary.md)
+- [SQL schema](reports/nhanes/b02/schema.sql) and [aggregate queries](reports/nhanes/b02/aggregate_queries.sql)
+- [Research metadata](reports/nhanes/b02/research_metadata.json)
+
+Download the notebook, upload to Colab and run all. It creates a local SQLite database; never commit that database or microdata. B03 not started.
