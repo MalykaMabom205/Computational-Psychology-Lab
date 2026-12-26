@@ -1,0 +1,39 @@
+variable,role,included_in_default_predictors
+age_years,candidate_predictor,True
+age_group,research_only_or_structurally_ineligible,False
+sex_code,candidate_predictor,True
+race_ethnicity_code,candidate_predictor,True
+poverty_ratio,candidate_predictor,True
+education_code,research_only_or_structurally_ineligible,False
+household_income_code,candidate_predictor,True
+weekday_sleep_hours_code,research_only_or_structurally_ineligible,False
+weekend_sleep_hours_code,research_only_or_structurally_ineligible,False
+sleep_trouble_reported,research_only_or_structurally_ineligible,False
+vigorous_work,candidate_predictor,True
+vigorous_recreation,candidate_predictor,True
+moderate_recreation,candidate_predictor,True
+sedentary_minutes,candidate_predictor,True
+asthma_history,candidate_predictor,True
+arthritis_history,research_only_or_structurally_ineligible,False
+coronary_heart_disease_history,research_only_or_structurally_ineligible,False
+cancer_history,research_only_or_structurally_ineligible,False
+SEQN,key / design / outcome / leakage exclusion,False
+adult_mec,key / design / outcome / leakage exclusion,False
+WTMEC2YR,key / design / outcome / leakage exclusion,False
+WTINT2YR,key / design / outcome / leakage exclusion,False
+SDMVSTRA,key / design / outcome / leakage exclusion,False
+SDMVPSU,key / design / outcome / leakage exclusion,False
+DPQ100,key / design / outcome / leakage exclusion,False
+phq_valid_n,key / design / outcome / leakage exclusion,False
+phq9_score,key / design / outcome / leakage exclusion,False
+phq9_band,key / design / outcome / leakage exclusion,False
+phq9_ge10,key / design / outcome / leakage exclusion,False
+DPQ010,key / design / outcome / leakage exclusion,False
+DPQ020,key / design / outcome / leakage exclusion,False
+DPQ030,key / design / outcome / leakage exclusion,False
+DPQ040,key / design / outcome / leakage exclusion,False
+DPQ050,key / design / outcome / leakage exclusion,False
+DPQ060,key / design / outcome / leakage exclusion,False
+DPQ070,key / design / outcome / leakage exclusion,False
+DPQ080,key / design / outcome / leakage exclusion,False
+DPQ090,key / design / outcome / leakage exclusion,False
