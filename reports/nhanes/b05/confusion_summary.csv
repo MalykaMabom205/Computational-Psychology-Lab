@@ -1,0 +1,9 @@
+model,weighting,unit,tn,fp,fn,tp
+Prevalence baseline,survey_weighted,weighted_share,0.0,0.9032784138155681,0.0,0.096721586184432
+Prevalence baseline,unweighted,sample_count,0.0,836.0,0.0,89.0
+Logistic regression,survey_weighted,weighted_share,0.8609878913213722,0.04229052249419579,0.08700664151057325,0.00971494467385871
+Logistic regression,unweighted,sample_count,797.0,39.0,79.0,10.0
+Random forest,survey_weighted,weighted_share,0.749991314282143,0.15328709953342487,0.06498413926115257,0.03173744692327942
+Random forest,unweighted,sample_count,660.0,176.0,56.0,33.0
+XGBoost,survey_weighted,weighted_share,0.3998513015625727,0.5034271122529953,0.030038972800886563,0.06668261338354542
+XGBoost,unweighted,sample_count,296.0,540.0,20.0,69.0
