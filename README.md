@@ -44,7 +44,7 @@ Convenience-sampled, anonymous online self-reports are not a representative clin
 - [Research metadata and source hashes](reports/nhanes/b01/research_metadata.json)
 - [Official NHANES source](https://wwwn.cdc.gov/nchs/nhanes/)
 
-Download the notebook and upload to Colab; Runtime → Run all. The notebook uses pandas, numpy, matplotlib, lxml and Python standard library. It exports aggregate-only audit tables and PNGs. No raw data, person-level scores, or private faculty material are committed. B02 integration/scoring is not started.
+Download the notebook and upload to Colab; Runtime → Run all. The notebook uses pandas, numpy, matplotlib, lxml and Python standard library. It exports aggregate-only audit tables and PNGs. No raw data, person-level scores, or private faculty material are committed. B02 verified; see below.
 
 ### B02 — Integration, PHQ-9 scoring and SQL (verified)
 
@@ -55,7 +55,7 @@ All five source hashes match B01. 9,254 full survey records retained; 5,533 adul
 - [SQL schema](reports/nhanes/b02/schema.sql) and [aggregate queries](reports/nhanes/b02/aggregate_queries.sql)
 - [Research metadata](reports/nhanes/b02/research_metadata.json)
 
-Download the notebook, upload to Colab and run all. It creates a local SQLite database; never commit that database or microdata. B03 not started.
+Download the notebook, upload to Colab and run all. It creates a local SQLite database; never commit that database or microdata. B03 verified; see below.
 
 ### B03 — Survey-weighted epidemiology & EDA (verified)
 
@@ -119,4 +119,15 @@ All five notebook code cells executed, all 21 aggregate source Git blob hashes v
 - [Setup and deployment instructions](apps/nhanes/README.md)
 - [Automated test results](apps/nhanes/test_results.json)
 
-Run locally from the repository root: `python -m pip install -r apps/nhanes/requirements.txt`, then `streamlit run apps/nhanes/app.py`. Optional Streamlit Community Cloud main file: `apps/nhanes/app.py`. Keep the repository private and use authorized deployment only. B08 not started.
+Run locally from the repository root: `python -m pip install -r apps/nhanes/requirements.txt`, then `streamlit run apps/nhanes/app.py`. Optional Streamlit Community Cloud main file: `apps/nhanes/app.py`. Keep the repository private and use authorized deployment only. B08 executed; see below.
+
+
+### B08 — Research report and reproducibility (executed)
+
+All four notebook code cells executed; all 28 pinned aggregate source Git blob hashes matched. A seven-page independent portfolio research report and Markdown version synthesize B01–B07, including survey-weighted epidemiology, adjusted associations, classifier validation, explanations, subgroup errors, missing-data sensitivity, limitations and reproducibility. B08 is a synthesis of verified prior aggregate results, not a new respondent-level analysis, clinical validation, or peer-reviewed study.
+
+- [B08 Colab notebook](notebooks/nhanes/B08_NHANES_Research_Report_and_Reproducibility.ipynb)
+- [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
+- [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
+
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; personal Colab run of B08 pending. Next independent branches: OCEAN A02 and NSCH C01.
