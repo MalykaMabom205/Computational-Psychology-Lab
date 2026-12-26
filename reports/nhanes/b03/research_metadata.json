@@ -1,0 +1,39 @@
+{
+  "stage": "B03",
+  "cycle": "2017-2018",
+  "run_utc": "2026-12-26T03:12:18.265695+00:00",
+  "b01_source_hashes_matched": 5,
+  "positive_mec_design_frame_n": 8704,
+  "full_demographic_n": 9254,
+  "adult_mec_n": 5533,
+  "complete_phq9_n": 5068,
+  "weight": "WTMEC2YR",
+  "strata": 15,
+  "stratum_psu_pairs": 30,
+  "overall_domain_df": 15,
+  "variance": "stratified with-replacement Taylor linearization; full positive MEC design frame",
+  "ci": "approximate logit-Taylor t intervals; means use t intervals; not Korn-Graubard",
+  "suppression": "project conservative thresholds, not formal NCHS publication clearance",
+  "correlation": "weighted Pearson descriptive; unweighted Spearman sensitivity; no tests",
+  "subgroup_estimates_suppressed": 0,
+  "tests": [
+    "source hashes",
+    "cohort counts",
+    "direct weighted mean",
+    "independent two-PSU variance",
+    "weight scale invariance",
+    "constant outcome",
+    "tiny-domain suppression",
+    "correlation symmetry/PSD",
+    "B02 unweighted sensitivity match"
+  ],
+  "row_level_exported": false,
+  "model_fitted": false,
+  "adjusted_hypothesis_tests_performed": false,
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  }
+}
