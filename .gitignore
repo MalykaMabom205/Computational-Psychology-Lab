@@ -21,3 +21,6 @@ nhanes_b02/
 nhanes_b03/
 
 nhanes_b04/
+
+nhanes_b05/
+*.joblib
