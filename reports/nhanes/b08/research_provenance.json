@@ -1,0 +1,152 @@
+{
+  "stage": "B08",
+  "source_artifacts": [
+    {
+      "key": "b01/audit_summary.md",
+      "path": "reports/nhanes/b01/audit_summary.md",
+      "git_blob_sha": "088b2955698e7c97f2aafcf9c7b04be7cbbadd05"
+    },
+    {
+      "key": "b02/audit_summary.md",
+      "path": "reports/nhanes/b02/audit_summary.md",
+      "git_blob_sha": "c7804580da5aa68cff0c3b24f99744ddb74f909c"
+    },
+    {
+      "key": "b03/overall_weighted.csv",
+      "path": "reports/nhanes/b03/overall_weighted.csv",
+      "git_blob_sha": "1e3b213a024c571b2f5ef50b8c3d315b327d1d09"
+    },
+    {
+      "key": "b03/weighted_severity.csv",
+      "path": "reports/nhanes/b03/weighted_severity.csv",
+      "git_blob_sha": "c056c78e5f763d1de1e8f7971c7832d72262815a"
+    },
+    {
+      "key": "b03/subgroup_screening.csv",
+      "path": "reports/nhanes/b03/subgroup_screening.csv",
+      "git_blob_sha": "7a0c25e2946ee2f4a34e465286ce76017f99bb7c"
+    },
+    {
+      "key": "b03/weighted_missing_sensitivity.csv",
+      "path": "reports/nhanes/b03/weighted_missing_sensitivity.csv",
+      "git_blob_sha": "e85779a3024f8d88a59fef0b6646c9488c7df088"
+    },
+    {
+      "key": "b03/weighted_pearson.csv",
+      "path": "reports/nhanes/b03/weighted_pearson.csv",
+      "git_blob_sha": "a6060536c3b53ee8ce990381db4d4ae45ce4e244"
+    },
+    {
+      "key": "b04/primary_regression.csv",
+      "path": "reports/nhanes/b04/primary_regression.csv",
+      "git_blob_sha": "54cb44e5b5adab4ab10f4fef434f63c3553d997b"
+    },
+    {
+      "key": "b04/missing_and_specification_sensitivity.csv",
+      "path": "reports/nhanes/b04/missing_and_specification_sensitivity.csv",
+      "git_blob_sha": "7d3147303882f9abd1397c3a43691f228610f636"
+    },
+    {
+      "key": "b05/test_metrics.csv",
+      "path": "reports/nhanes/b05/test_metrics.csv",
+      "git_blob_sha": "61ce5cd015c92731886814436a077a87938d814c"
+    },
+    {
+      "key": "b05/validation_metrics.csv",
+      "path": "reports/nhanes/b05/validation_metrics.csv",
+      "git_blob_sha": "cf986b6f67a8ff0a3eb62c92c95eb6951b54cd08"
+    },
+    {
+      "key": "b05/calibration_metrics.csv",
+      "path": "reports/nhanes/b05/calibration_metrics.csv",
+      "git_blob_sha": "42f21a1b0f208f2714122c0a27ea221407586c6b"
+    },
+    {
+      "key": "b05/split_audit.csv",
+      "path": "reports/nhanes/b05/split_audit.csv",
+      "git_blob_sha": "a14d298d2a5b2bee954875a42db543d3938656fc"
+    },
+    {
+      "key": "b05/reliability_bins.csv",
+      "path": "reports/nhanes/b05/reliability_bins.csv",
+      "git_blob_sha": "3112ff07bbaaa3ce383a3eed6cf4d234c40d6482"
+    },
+    {
+      "key": "b06/shap_summary.csv",
+      "path": "reports/nhanes/b06/shap_summary.csv",
+      "git_blob_sha": "9731292f6f2aca0f24254fcddd4a6070429371ee"
+    },
+    {
+      "key": "b06/permutation_importance.csv",
+      "path": "reports/nhanes/b06/permutation_importance.csv",
+      "git_blob_sha": "5eb0350656bed267852abcb1432563d9e6e8c4bd"
+    },
+    {
+      "key": "b06/subgroup_metrics.csv",
+      "path": "reports/nhanes/b06/subgroup_metrics.csv",
+      "git_blob_sha": "df79801e3f9cd8078651c2e6c4dc677d16ddc9b4"
+    },
+    {
+      "key": "b06/subgroup_calibration_bins.csv",
+      "path": "reports/nhanes/b06/subgroup_calibration_bins.csv",
+      "git_blob_sha": "81c2a31637ef950e9cfcb74198f383657115135e"
+    },
+    {
+      "key": "b06/error_summary.csv",
+      "path": "reports/nhanes/b06/error_summary.csv",
+      "git_blob_sha": "a6a627bdf990b2055e89dbe772e99e52080431f7"
+    },
+    {
+      "key": "b06/ablation_metrics.csv",
+      "path": "reports/nhanes/b06/ablation_metrics.csv",
+      "git_blob_sha": "426b5b374141f91315cbd74b0ca54800c9c678e0"
+    },
+    {
+      "key": "b06/disparity_gaps.csv",
+      "path": "reports/nhanes/b06/disparity_gaps.csv",
+      "git_blob_sha": "0e16daec7d2418c3b21c01240b35a9667eec7490"
+    },
+    {
+      "key": "b07/test_results.json",
+      "path": "apps/nhanes/test_results.json",
+      "git_blob_sha": "388e6399f3392203b716363692a95df36ab21f2d"
+    },
+    {
+      "key": "b01/research_metadata.json",
+      "path": "reports/nhanes/b01/research_metadata.json",
+      "git_blob_sha": "bc6c57e585985c7cc9751afcf6d52fe4cf286491"
+    },
+    {
+      "key": "b02/research_metadata.json",
+      "path": "reports/nhanes/b02/research_metadata.json",
+      "git_blob_sha": "e15d2e04f8f4d9de9e73e59d61aa1a87152bb260"
+    },
+    {
+      "key": "b03/research_metadata.json",
+      "path": "reports/nhanes/b03/research_metadata.json",
+      "git_blob_sha": "36741a5c19202ca8bb4a75ab39be79b955d37a74"
+    },
+    {
+      "key": "b04/research_metadata.json",
+      "path": "reports/nhanes/b04/research_metadata.json",
+      "git_blob_sha": "9d407f9acfd3692f2d3e015a72b66f00883d5403"
+    },
+    {
+      "key": "b05/research_metadata.json",
+      "path": "reports/nhanes/b05/research_metadata.json",
+      "git_blob_sha": "f85231d3d1736dba629a23f54e21f5adcefbab17"
+    },
+    {
+      "key": "b06/research_metadata.json",
+      "path": "reports/nhanes/b06/research_metadata.json",
+      "git_blob_sha": "6d506e5b0c22460cd48d2ff764b41362c8f72869"
+    }
+  ],
+  "verification": {
+    "hashes": 28,
+    "cohort_and_metrics": "passed",
+    "suppression": "passed",
+    "b07_app_checks": 13
+  },
+  "scope": "aggregate synthesis only; no new analysis or clinical claim"
+}
