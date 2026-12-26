@@ -1,0 +1,6 @@
+domain,n,weighted_pct_of_adult_mec
+adult MEC,5533,100.0
+complete outcome,5068,93.87499808398532
+primary complete case,4412,83.71810035834913
+complete outcome excluded for predictors,656,10.156897725636156
+missing outcome with observed predictors,359,4.907436392555522
