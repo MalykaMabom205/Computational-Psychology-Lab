@@ -1,0 +1,49 @@
+variant,dimension,metric,reportable_groups,max_minus_min
+B05 full,Age,sensitivity,3,0.15128372085606523
+B05 full,Age,false_positive_rate,3,0.09630297828361885
+B05 full,Age,flag_rate,3,0.08896847528809082
+B05 full,Age,calibration_gap,3,0.02133405048882489
+B05 full,Poverty ratio,sensitivity,3,0.6540484930083723
+B05 full,Poverty ratio,false_positive_rate,3,0.5941571199198923
+B05 full,Poverty ratio,flag_rate,3,0.6115320362260448
+B05 full,Poverty ratio,calibration_gap,3,0.044772251776804245
+B05 full,Race/ethnicity,sensitivity,3,0.13950251749962353
+B05 full,Race/ethnicity,false_positive_rate,3,0.10789081223208997
+B05 full,Race/ethnicity,flag_rate,3,0.10953638605348884
+B05 full,Race/ethnicity,calibration_gap,3,0.02766522246970951
+B05 full,Recorded sex,sensitivity,2,0.3625228457169096
+B05 full,Recorded sex,false_positive_rate,2,0.15298560969429156
+B05 full,Recorded sex,flag_rate,2,0.17940757603833551
+B05 full,Recorded sex,calibration_gap,2,0.04666680101123784
+Without age/sex/race,Age,sensitivity,3,0.05566069155834229
+Without age/sex/race,Age,false_positive_rate,3,0.03222028366153579
+Without age/sex/race,Age,flag_rate,3,0.026717379460114855
+Without age/sex/race,Age,calibration_gap,3,0.018028854775023237
+Without age/sex/race,Poverty ratio,sensitivity,3,0.16533716058480968
+Without age/sex/race,Poverty ratio,false_positive_rate,3,0.296850330784598
+Without age/sex/race,Poverty ratio,flag_rate,3,0.2708670655145285
+Without age/sex/race,Poverty ratio,calibration_gap,3,0.07750051726263901
+Without age/sex/race,Race/ethnicity,sensitivity,3,0.10323002269437347
+Without age/sex/race,Race/ethnicity,false_positive_rate,3,0.0861775569845886
+Without age/sex/race,Race/ethnicity,flag_rate,3,0.08524647690946743
+Without age/sex/race,Race/ethnicity,calibration_gap,3,0.01761079225308694
+Without age/sex/race,Recorded sex,sensitivity,2,0.010678621733950289
+Without age/sex/race,Recorded sex,false_positive_rate,2,0.030170877950876133
+Without age/sex/race,Recorded sex,flag_rate,2,0.027528641210042643
+Without age/sex/race,Recorded sex,calibration_gap,2,0.06495153050742078
+Without sex/race,Age,sensitivity,3,0.043317092751339055
+Without sex/race,Age,false_positive_rate,3,0.016634741501992872
+Without sex/race,Age,flag_rate,3,0.014371256585049341
+Without sex/race,Age,calibration_gap,3,0.022666739306953287
+Without sex/race,Poverty ratio,sensitivity,3,0.1865714090849487
+Without sex/race,Poverty ratio,false_positive_rate,3,0.23822429147625981
+Without sex/race,Poverty ratio,flag_rate,3,0.2279319485628052
+Without sex/race,Poverty ratio,calibration_gap,3,0.05760842614250464
+Without sex/race,Race/ethnicity,sensitivity,3,0.15464540635034546
+Without sex/race,Race/ethnicity,false_positive_rate,3,0.09271387625660735
+Without sex/race,Race/ethnicity,flag_rate,3,0.09899149509529118
+Without sex/race,Race/ethnicity,calibration_gap,3,0.019550883590930893
+Without sex/race,Recorded sex,sensitivity,2,0.03591842671189352
+Without sex/race,Recorded sex,false_positive_rate,2,0.045563880099265805
+Without sex/race,Recorded sex,flag_rate,2,0.04592504406109636
+Without sex/race,Recorded sex,calibration_gap,2,0.06403455133434502
