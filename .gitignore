@@ -1,0 +1,14 @@
+data/
+**/data/raw/
+**/data/processed/
+nhanes_b01/
+computational_psychology_lab/
+*.XPT
+*.xpt
+*.zip
+*.env
+.env
+*kaggle.json
+.ipynb_checkpoints/
+__pycache__/
+.venv/
