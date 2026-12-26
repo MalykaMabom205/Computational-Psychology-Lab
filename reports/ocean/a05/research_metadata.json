@@ -1,0 +1,57 @@
+{
+  "stage": "A05",
+  "source_url": "https://openpsychometrics.org/_rawdata/BIG5.zip",
+  "data_sha256": "05c05fbcd9f946a121a71e710db9f580d1a1b0b289521a93c4fe840c61487e0d",
+  "codebook_sha256": "ca4921264d18457e69098c8bfe91f54f56cda75cc09c730f62e1c4c7c2686909",
+  "archive_sha256": "67953298d75d3279d0486e7f4ec0195efc26a9e790b15e511cbcf4551751ba53",
+  "cohort_n": 19718,
+  "train_n": 11830,
+  "validation_n": 3944,
+  "heldout_n": 3944,
+  "seed": 20261227,
+  "candidate_k": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "methods": [
+    "KMeans",
+    "GMM",
+    "Ward"
+  ],
+  "selection": "highest eligible validation silhouette; fixed sample 2000; minimum group n 100",
+  "ward_train_cap": 2500,
+  "selected_method": "KMeans",
+  "selected_k": 2,
+  "selected_validation_silhouette": 0.19877211319318192,
+  "selected_heldout_silhouette": 0.1943208178274002,
+  "selected_bootstrap_median_ari": 0.9682999211999825,
+  "bootstrap_replicates_per_method": 20,
+  "null_replicates": 20,
+  "profile_reportable": true,
+  "pca_variance_ratio_2": [
+    0.3408516624842648,
+    0.19711476870044395
+  ],
+  "individual_exports": false,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "limitations": [
+    "same previously explored convenience sample",
+    "no external validation",
+    "nearest-centroid extension for Ward subset",
+    "model-defined clusters not natural types",
+    "Gaussian null approximate",
+    "PCA vs hard labels not equal complexity"
+  ],
+  "timestamp_utc": "2026-12-26T23:32:58.910854+00:00"
+}
