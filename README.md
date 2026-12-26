@@ -66,4 +66,17 @@ B03 retains all 8,704 positive MEC weight records, including 5,533 adult MEC and
 - [Research metadata](reports/nhanes/b03/research_metadata.json)
 - [Weighted estimates](reports/nhanes/b03/overall_weighted.csv)
 
-Run all in Colab. Only aggregate reports are committed. B04 not started.
+Run all in Colab. Only aggregate reports are committed. B04 verified; see below.
+
+ 
+### B04 — Survey-weighted regression and inference (verified)
+
+All 11 code cells executed on the original CDC files; all five hashes matched B01–B03. The full positive MEC design comprises 8,704 records; the primary complete-case regression includes 4,412 adults and 386 positive PHQ-9 screens. Design-aware Taylor-linearized covariance uses 15 strata and 30 masked PSU pairs, with 9 conservative residual degrees of freedom for the primary model. All four primary exposure contrasts passed Holm correction at 0.05. The adjusted odds ratio for poverty-income ratio below 1 versus at least 2 was 2.95 (pointwise 95% CI 2.29–3.81). These B03-informed, cross-sectional associations are exploratory, not clinical diagnoses or causal claims.
+
+- [B04 Colab notebook](notebooks/nhanes/B04_NHANES_Survey_Weighted_Regression_and_Inference.ipynb)
+- [Aggregate audit](reports/nhanes/b04/audit_summary.md)
+- [Primary regression](reports/nhanes/b04/primary_regression.csv)
+- [Missing-data and specification sensitivity](reports/nhanes/b04/missing_and_specification_sensitivity.csv)
+- [Research metadata](reports/nhanes/b04/research_metadata.json)
+
+Run all in Colab; the notebook generates aggregate CSVs and forest plots in a ZIP. No individual-level records or private research materials are committed. B05 not started.
