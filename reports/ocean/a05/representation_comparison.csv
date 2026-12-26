@@ -1,0 +1,7 @@
+representation,dimension_or_k,heldout_rmse,encoding
+KMeans,2,0.8903984871967346,one hard label
+Ward,2,0.9100820549617339,one hard label
+GMM,2,0.9128620660468003,one hard label
+PCA,2,0.68087223101635,continuous coordinates
+PCA,3,0.5291550442643311,continuous coordinates
+PCA,5,5.20987246689342e-16,continuous coordinates
