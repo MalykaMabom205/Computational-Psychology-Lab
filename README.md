@@ -56,3 +56,14 @@ All five source hashes match B01. 9,254 full survey records retained; 5,533 adul
 - [Research metadata](reports/nhanes/b02/research_metadata.json)
 
 Download the notebook, upload to Colab and run all. It creates a local SQLite database; never commit that database or microdata. B03 not started.
+
+### B03 — Survey-weighted epidemiology & EDA (verified)
+
+B03 retains all 8,704 positive MEC weight records, including 5,533 adult MEC and 5,068 complete PHQ-9 responses. All five source hashes match B01/B02. The weighted complete-response screening-positive estimate is 8.53% (approximate design-aware 95% CI 7.49–9.70%); unweighted comparator 9.06%. Weighted extreme all-adult missing-outcome bounds 8.04–13.90%. Exploratory, conditional on outcome availability; not official prevalence, diagnosed depression, or causal findings. Taylor linearization with domain-aware design, logit-t CIs, project-specific reliability screen (not formal NCHS clearance). All 34 subgroup domains passed this screen.
+
+- [B03 notebook](notebooks/nhanes/B03_NHANES_Depression_Epidemiology_and_EDA.ipynb)
+- [Aggregate audit](reports/nhanes/b03/audit_summary.md)
+- [Research metadata](reports/nhanes/b03/research_metadata.json)
+- [Weighted estimates](reports/nhanes/b03/overall_weighted.csv)
+
+Run all in Colab. Only aggregate reports are committed. B04 not started.
