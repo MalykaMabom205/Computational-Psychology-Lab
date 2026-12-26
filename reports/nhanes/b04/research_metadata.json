@@ -1,0 +1,90 @@
+{
+  "project": "Computational Psychology Lab",
+  "author": "Malyka Mabom",
+  "stage": "B04",
+  "cycle": "2017\u20132018",
+  "data_sources": [
+    {
+      "file": "DEMO_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.XPT",
+      "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
+      "matches_b01": true,
+      "bytes": 3412720,
+      "acquisition": "verified cache"
+    },
+    {
+      "file": "DPQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.XPT",
+      "sha256": "1c075f332e79736bd2360b41b0c10ed526883417e0b5996c407b1c564b01ca24",
+      "matches_b01": true,
+      "bytes": 489280,
+      "acquisition": "verified cache"
+    },
+    {
+      "file": "SLQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.XPT",
+      "sha256": "5486e1c51d56a959c94106d131a11b2e58bdec8ff30917ad7748917c6fa09f3a",
+      "matches_b01": true,
+      "bytes": 470560,
+      "acquisition": "verified cache"
+    },
+    {
+      "file": "PAQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.XPT",
+      "sha256": "048120aa3a5c8b5cd457ad3e13dfd62d728b12ea6644960e933ad374ec907e79",
+      "matches_b01": true,
+      "bytes": 799600,
+      "acquisition": "verified cache"
+    },
+    {
+      "file": "MCQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.XPT",
+      "sha256": "79c50c805a377fcd61d44fae8b86a16af0a5741f8b1aeebda918d7d743c68f98",
+      "matches_b01": true,
+      "bytes": 5420800,
+      "acquisition": "verified cache"
+    }
+  ],
+  "analysis": "exploratory survey-weighted logistic regression",
+  "outcome": "complete PHQ-9 score >=10 screening positive",
+  "weight": "WTMEC2YR",
+  "stratum": "SDMVSTRA",
+  "psu": "SDMVPSU",
+  "full_design_n": 8704,
+  "primary_domain_n": 4412,
+  "primary_events": 386,
+  "primary_terms": [
+    "intercept",
+    "poverty_lt1",
+    "poverty_1_to_lt2",
+    "no_vigorous_recreation",
+    "sedentary_per_120min",
+    "age_per_decade",
+    "female_vs_male"
+  ],
+  "primary_test_family": [
+    "poverty_lt1",
+    "poverty_1_to_lt2",
+    "no_vigorous_recreation",
+    "sedentary_per_120min"
+  ],
+  "multiplicity": "Holm, 4 two-sided tests, alpha .05",
+  "variance": "stratified with-replacement Taylor linearized sandwich; domain-zero contributions",
+  "df": "represented PSUs minus represented strata minus slopes; full design df sensitivity",
+  "limitations": [
+    "B03-informed exploratory analyses, not independent confirmatory tests",
+    "cross-sectional self-report; no causal or diagnostic claims",
+    "complete-case selection, residual confounding, odds ratio noncollapsibility",
+    "limited survey degrees of freedom; custom estimator not cross-checked against R survey",
+    "sensitivity scenarios are not OR bounds",
+    "no respondent-level exports"
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "execution_utc": "2026-12-26T04:02:08.022452+00:00"
+}
