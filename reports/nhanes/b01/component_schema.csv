@@ -1,0 +1,6 @@
+component,rows,columns,selected_columns,missing_seqn,duplicate_seqn,xport_zero_artifacts_normalized
+DEMO_J,9254,46,12,0,0,18308
+DPQ_J,5533,11,11,0,0,37564
+SLQ_J,6161,11,4,0,0,7190
+PAQ_J,5856,17,5,0,0,3
+MCQ_J,8897,76,5,0,0,0
