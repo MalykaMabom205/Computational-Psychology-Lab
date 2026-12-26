@@ -93,4 +93,18 @@ All 13 notebook code cells executed on verified 2017–2018 CDC files. Eligible 
 - [Calibration metrics](reports/nhanes/b05/calibration_metrics.csv)
 - [Research metadata](reports/nhanes/b05/research_metadata.json)
 
-Run all in Colab. Aggregate ZIP contains only safe reports and plots. Fitted model bundles remain local and must not be committed or shared. B06 not started.
+Run all in Colab. Aggregate ZIP contains only safe reports and plots. Fitted model bundles remain local and must not be committed or shared. B06 verified; see below.
+
+
+### B06 — Explainable AI, fairness and error analysis (verified)
+
+All 14 code cells executed on the verified CDC sources. B05 selected Random Forest reproduced with pinned scikit-learn 1.6.1 and SHAP 0.49.1; locked threshold 0.12 and test AP 0.1730, AUC 0.6195, F1 0.2253. Poverty ratio led grouped positive-class raw probability TreeSHAP and calibrated weighted AP permutation importance. 11 subgroup domains reportable, 4 suppressed. Recorded-sex sensitivity 44.94% vs 8.69%; overall weighted sensitivity 32.81%. Ablation test AP 0.1439 without sex/race and 0.1423 without age/sex/race; sensitivity fell. Exploratory retrospective internal audit, not clinical diagnosis, causal effects, nationally representative performance, or fairness certification. No alternative selected from test data.
+
+- [B06 Colab notebook](notebooks/nhanes/B06_NHANES_Explainable_AI_Fairness_and_Error_Analysis.ipynb)
+- [Aggregate audit](reports/nhanes/b06/audit_summary.md)
+- [SHAP summary](reports/nhanes/b06/shap_summary.csv) and [permutation importance](reports/nhanes/b06/permutation_importance.csv)
+- [Subgroup audit](reports/nhanes/b06/subgroup_metrics.csv) and [calibration bins](reports/nhanes/b06/subgroup_calibration_bins.csv)
+- [Ablation](reports/nhanes/b06/ablation_metrics.csv) and [disparity gaps](reports/nhanes/b06/disparity_gaps.csv)
+- [Research metadata](reports/nhanes/b06/research_metadata.json)
+
+Run all in a fresh Colab session; restart if package installation requires it. Aggregate ZIP includes safe tables and figures only. B07 not started.
