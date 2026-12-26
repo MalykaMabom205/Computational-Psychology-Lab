@@ -38,7 +38,7 @@ Six code cells executed on the original publisher archive, including live acquis
 
 Saved A02 Colab independently verified: all six code cells executed without errors. Do not publish the local SQLite database.
 
-## A03 — OCEAN statistical EDA and personality trait analysis (executed)
+## A03 — OCEAN statistical EDA and personality trait analysis (Colab verified)
 
 All nine code cells executed on the pinned publisher release; A02 source hashes and all ten mean/SD checks matched. 19,718 complete profiles; strongest Pearson association E–A (r=0.3340); 10/10 pair tests and 15/15 unadjusted demographic tests pass separate Holm corrections. All reported demographic groups meet n≥100; no intersections. Excluding 26 constant responses changed means by at most 0.00112 and correlations by at most 0.00240. Exploratory sample associations, not causal, clinically validated, representative, or evidence of measurement invariance. Numeric zero p-values indicate underflow. No respondent-level exports.
 
@@ -46,11 +46,21 @@ All nine code cells executed on the pinned publisher release; A02 source hashes 
 - [Audit](reports/ocean/a03/audit_summary.md) and [research metadata](reports/ocean/a03/research_metadata.json)
 - [Trait summary](reports/ocean/a03/trait_summary.csv), [correlations](reports/ocean/a03/trait_correlations.csv), [demographic tests](reports/ocean/a03/demographic_tests.csv), [mean sensitivity](reports/ocean/a03/sensitivity_means.csv)
 
-Run all in Colab to regenerate aggregate tables, four plots and ZIP. A04 not started.
+Saved A03 Colab independently verified: all nine code cells executed without errors.
+
+## A04 — OCEAN advanced psychometrics and factor analysis (executed)
+
+All ten code cells executed on pinned original archive. Ten A02 mean/SD and five alpha checks passed; 19,718 complete profiles split into 13,802 discovery and 5,916 held-out rows. Full-sample alpha 0.794–0.892 and single-factor omega 0.793–0.893; KMO 0.909. Discovery PCA-eigenvalue parallel analysis (100 independently permuted marginal-preserving nulls) retained seven components. Gaussian varimax EFA compared 1, 5 and 7 factors; five-factor dominant-domain agreement 50/50 on both discovery and independent held-out replication, minimum Tucker congruence 0.9982. Frozen held-out correlation RMSE 0.12814, 0.03517, 0.02682 respectively. All models converged. Approximate ordinal-as-interval analysis; same previously explored sample, not CFA, measurement invariance or external validation. No individual-level exports.
+
+- [A04 notebook](notebooks/ocean/A04_OCEAN_Advanced_Psychometrics_and_Factor_Analysis.ipynb)
+- [Audit](reports/ocean/a04/audit_summary.md) and [metadata](reports/ocean/a04/research_metadata.json)
+- [Reliability](reports/ocean/a04/reliability.csv), [item diagnostics](reports/ocean/a04/item_diagnostics.csv), [parallel analysis](reports/ocean/a04/parallel_analysis.csv), [factor model metrics](reports/ocean/a04/factor_model_metrics.csv), [loadings](reports/ocean/a04/factor_loadings.csv) and [stability](reports/ocean/a04/factor_stability.csv)
+
+Run all in Colab to regenerate the aggregate ZIP and four figures. A05 not started.
 
 ## Planned stages
 
-04: reliability and factor analysis; 05: clustering and stability; 06: fairness and explainability; 07: an aggregate-only educational Streamlit explorer; 08: report and reproducibility.
+05: clustering and stability; 06: fairness and explainability; 07: an aggregate-only educational Streamlit explorer; 08: report and reproducibility.
 
 ## Ethics and scope
 
@@ -151,7 +161,7 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A03 executed; next A04–A08, then NSCH C01–C08.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A04 executed; next A05–A08, then NSCH C01–C08.
 
 ## Expanded research roadmap
 
