@@ -1,0 +1,6 @@
+file,url,sha256,matches_b01,bytes,acquisition
+DEMO_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.XPT,c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec,True,3412720,verified cache
+DPQ_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.XPT,1c075f332e79736bd2360b41b0c10ed526883417e0b5996c407b1c564b01ca24,True,489280,verified cache
+SLQ_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.XPT,5486e1c51d56a959c94106d131a11b2e58bdec8ff30917ad7748917c6fa09f3a,True,470560,verified cache
+PAQ_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.XPT,048120aa3a5c8b5cd457ad3e13dfd62d728b12ea6644960e933ad374ec907e79,True,799600,verified cache
+MCQ_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.XPT,79c50c805a377fcd61d44fae8b86a16af0a5741f8b1aeebda918d7d743c68f98,True,5420800,verified cache
