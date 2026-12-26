@@ -1,0 +1,4 @@
+method,k,excluded_training_constants,ari,converged
+KMeans,2,14,0.9848410328428148,True
+Ward,2,14,0.1915266796913492,True
+GMM,2,14,0.9939225171604299,True
