@@ -1,0 +1,18 @@
+{
+  "passed": 13,
+  "checks": [
+    "Overview",
+    "Epidemiology",
+    "Epidemiology filter",
+    "Statistical associations",
+    "Regression sensitivity filter",
+    "Model validation",
+    "Model weighting and metric",
+    "Calibration partition",
+    "Explainability",
+    "Fairness & errors",
+    "Fairness dimension and metric",
+    "Ablation threshold policy",
+    "Methods & provenance"
+  ]
+}
