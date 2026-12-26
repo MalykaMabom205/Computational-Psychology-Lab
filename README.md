@@ -27,9 +27,20 @@ Run the notebook in Google Colab (upload the notebook locally; Runtime → Run a
 
 Quality flags are for review only; no rows were deleted. There is no timing variable.
 
+## A02 — OCEAN scoring, preliminary psychometrics and SQL (executed)
+
+Six code cells executed on the original publisher archive, including live acquisition. All 50 codebook items matched official IPIP wording; 18 items reverse-scored for OCEAN (high N = neuroticism). 19,718 complete questionnaires, 985,950 response records, 98,595 respondent-trait view rows; strict and relaxed Python/SQL scores agree exactly to numerical tolerance, integrity and foreign keys passed. Preliminary alpha 0.794–0.892; not evidence of construct validity or measurement invariance. A01 counts reproduced, but historical A01 hash metadata unavailable at its linked path, so the publisher data/codebook hashes were newly pinned. No person-level exports.
+
+- [A02 notebook](notebooks/ocean/A02_OCEAN_Personality_Scoring_Psychometric_Validation_and_SQL.ipynb)
+- [Audit](reports/ocean/a02/audit_summary.md) and [metadata](reports/ocean/a02/research_metadata.json)
+- [Schema](reports/ocean/a02/schema.sql) and [aggregate SQL](reports/ocean/a02/aggregate_queries.sql)
+- [Trait summary](reports/ocean/a02/trait_summary.csv), [preliminary reliability](reports/ocean/a02/preliminary_reliability.csv) and [sensitivity](reports/ocean/a02/sensitivity.csv)
+
+Run all in Colab. Do not publish the local SQLite database. A03 not started.
+
 ## Planned stages
 
-02: verified scoring key, completeness policy and SQL schema; 03: statistical EDA; 04: reliability and factor analysis; 05: clustering and stability; 06: fairness and explainability; 07: an aggregate-only educational Streamlit explorer; 08: report and reproducibility.
+ 03: statistical EDA; 04: reliability and factor analysis; 05: clustering and stability; 06: fairness and explainability; 07: an aggregate-only educational Streamlit explorer; 08: report and reproducibility.
 
 ## Ethics and scope
 
@@ -130,4 +141,8 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; personal Colab run of B08 pending. Next independent branches: OCEAN A02 and NSCH C01.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A02 executed; next A03–A08, then NSCH C01–C08.
+
+## Expanded research roadmap
+
+See [ROADMAP.md](ROADMAP.md) for the unified plan: complete OCEAN and NSCH, then aggregate dashboard; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). Future datasets are planned only, with documented access and governance gates. Do not merge respondent records across studies.
