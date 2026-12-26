@@ -79,4 +79,18 @@ All 11 code cells executed on the original CDC files; all five hashes matched B0
 - [Missing-data and specification sensitivity](reports/nhanes/b04/missing_and_specification_sensitivity.csv)
 - [Research metadata](reports/nhanes/b04/research_metadata.json)
 
-Run all in Colab; the notebook generates aggregate CSVs and forest plots in a ZIP. No individual-level records or private research materials are committed. B05 not started.
+Run all in Colab; the notebook generates aggregate CSVs and forest plots in a ZIP. No individual-level records or private research materials are committed. B05 verified; see below.
+
+
+### B05 — Predictive machine learning and validation (verified)
+
+All 13 notebook code cells executed on verified 2017–2018 CDC files. Eligible adults with complete PHQ-9: 5,068 (459 positive). Masked stratum-PSU-disjoint training/calibration/validation/test: 2,372/837/934/925 (15/5/5/5 PSUs); training-only preprocessing, normalized MEC-weighted fitting, independent sigmoid calibration, validation-only weighted F1 threshold and weighted average-precision selection. Random forest selected, threshold 0.12; test weighted ROC-AUC 0.6195, AP 0.1730 (prevalence baseline 0.0967), F1 0.2253, recall 0.3281, Brier 0.0858. Logistic regression and XGBoost compared. Model discrimination is modest, same-cycle B03/B04-informed, and test covers only five PSUs. Not clinically validated, diagnostic, future prediction, or nationally representative performance.
+
+- [B05 Colab notebook](notebooks/nhanes/B05_NHANES_Predictive_Machine_Learning_and_Validation.ipynb)
+- [Aggregate audit](reports/nhanes/b05/audit_summary.md)
+- [Validation metrics](reports/nhanes/b05/validation_metrics.csv)
+- [Held-out test metrics](reports/nhanes/b05/test_metrics.csv)
+- [Calibration metrics](reports/nhanes/b05/calibration_metrics.csv)
+- [Research metadata](reports/nhanes/b05/research_metadata.json)
+
+Run all in Colab. Aggregate ZIP contains only safe reports and plots. Fitted model bundles remain local and must not be committed or shared. B06 not started.
