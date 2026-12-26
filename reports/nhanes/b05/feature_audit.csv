@@ -1,0 +1,10 @@
+feature,type,training_missing_n
+age_years,numeric,0
+poverty_ratio,numeric,282
+sedentary_minutes,numeric,16
+sex_code,categorical,0
+race_ethnicity_code,categorical,0
+vigorous_work,categorical,2
+vigorous_recreation,categorical,0
+moderate_recreation,categorical,0
+asthma_history,categorical,2
