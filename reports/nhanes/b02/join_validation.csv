@@ -1,0 +1,5 @@
+component,source_n,matched_n,unmatched_demographic_n,adult_mec_matched_n,orphans,duplicates
+DPQ_J,5533,5533,3721,5533,0,0
+SLQ_J,6161,6161,3093,5533,0,0
+PAQ_J,5856,5856,3398,5533,0,0
+MCQ_J,8897,8897,357,5533,0,0
