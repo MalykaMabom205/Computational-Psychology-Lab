@@ -17,3 +17,5 @@ nhanes_b02/
 *.sqlite
 *.sqlite3
 *.db
+
+nhanes_b03/
