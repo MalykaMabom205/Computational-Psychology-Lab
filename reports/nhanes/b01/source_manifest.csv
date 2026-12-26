@@ -1,0 +1,11 @@
+file,url,bytes,sha256,acquisition,checked_at_utc
+DEMO_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.XPT,3412720,c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec,official download,2026-12-26T02:38:28.033904+00:00
+DEMO_J.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm,167262,07f8f1e7f884fab180ccf53c705652de9d663833fdad85b0d759919c8464cde0,official download,2026-12-26T02:38:27.714145+00:00
+DPQ_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.XPT,489280,1c075f332e79736bd2360b41b0c10ed526883417e0b5996c407b1c564b01ca24,official download,2026-12-26T02:38:27.888025+00:00
+DPQ_J.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.htm,42844,b3fa83998fc07246dad7e5a463007e1cea2ce2f1c9971c0c988edc5a9f1bdc12,official download,2026-12-26T02:38:27.955878+00:00
+SLQ_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.XPT,470560,5486e1c51d56a959c94106d131a11b2e58bdec8ff30917ad7748917c6fa09f3a,official download,2026-12-26T02:38:27.950825+00:00
+SLQ_J.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.htm,37776,d151c434f7a24b086cb1858d64708c63e33a8e49e7d2f54c33d881c3ba66b6f4,official download,2026-12-26T02:38:30.597816+00:00
+PAQ_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.XPT,799600,048120aa3a5c8b5cd457ad3e13dfd62d728b12ea6644960e933ad374ec907e79,official download,2026-12-26T02:38:31.019267+00:00
+PAQ_J.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm,57846,0d14e3602706ae11d6e977470bcb5c2b42301ad28c144090f7298f41dd92d764,official download,2026-12-26T02:38:30.882921+00:00
+MCQ_J.XPT,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.XPT,5420800,79c50c805a377fcd61d44fae8b86a16af0a5741f8b1aeebda918d7d743c68f98,official download,2026-12-26T02:38:31.062190+00:00
+MCQ_J.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm,257835,46e21d2184592135585af1999e603ce47b5685abbeb828858bb429fbe6f8ae44,official download,2026-12-26T02:38:30.871283+00:00
