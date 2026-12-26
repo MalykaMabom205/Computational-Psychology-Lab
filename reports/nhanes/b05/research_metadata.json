@@ -1,0 +1,139 @@
+{
+  "project": "Computational Psychology Lab",
+  "stage": "B05",
+  "author": "Malyka Mabom",
+  "cycle": "2017\u20132018",
+  "sources": [
+    {
+      "file": "DEMO_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.XPT",
+      "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
+      "matches_b01": true,
+      "bytes": 3412720,
+      "acquisition": "verified cache"
+    },
+    {
+      "file": "DPQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.XPT",
+      "sha256": "1c075f332e79736bd2360b41b0c10ed526883417e0b5996c407b1c564b01ca24",
+      "matches_b01": true,
+      "bytes": 489280,
+      "acquisition": "verified cache"
+    },
+    {
+      "file": "SLQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.XPT",
+      "sha256": "5486e1c51d56a959c94106d131a11b2e58bdec8ff30917ad7748917c6fa09f3a",
+      "matches_b01": true,
+      "bytes": 470560,
+      "acquisition": "verified cache"
+    },
+    {
+      "file": "PAQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.XPT",
+      "sha256": "048120aa3a5c8b5cd457ad3e13dfd62d728b12ea6644960e933ad374ec907e79",
+      "matches_b01": true,
+      "bytes": 799600,
+      "acquisition": "verified cache"
+    },
+    {
+      "file": "MCQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.XPT",
+      "sha256": "79c50c805a377fcd61d44fae8b86a16af0a5741f8b1aeebda918d7d743c68f98",
+      "matches_b01": true,
+      "bytes": 5420800,
+      "acquisition": "verified cache"
+    }
+  ],
+  "seed": 2027,
+  "target": "complete PHQ-9 >=10",
+  "selected_on_validation": "Random forest",
+  "selection_metric": "survey-weighted average precision; tie lower Brier",
+  "thresholds": {
+    "Prevalence baseline": 0.07,
+    "Logistic regression": 0.18,
+    "Random forest": 0.12,
+    "XGBoost": 0.07
+  },
+  "features": [
+    "age_years",
+    "poverty_ratio",
+    "sedentary_minutes",
+    "sex_code",
+    "race_ethnicity_code",
+    "vigorous_work",
+    "vigorous_recreation",
+    "moderate_recreation",
+    "asthma_history"
+  ],
+  "weight": "WTMEC2YR",
+  "split": "masked stratum-PSU disjoint; 15/5/5/5",
+  "training": "normalized survey weights; training-only unweighted preprocessing; fixed hyperparameters",
+  "calibration": "weighted sigmoid on disjoint calibration partition",
+  "validation": "threshold max weighted F1 fixed grid",
+  "model_parameters": {
+    "Logistic regression": {
+      "C": 1.0,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 2000,
+      "penalty": "deprecated",
+      "random_state": 2027,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "Random forest": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "gini",
+      "max_depth": 5,
+      "max_features": "sqrt",
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 20,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 250,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 2027,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "XGBoost": {
+      "objective": "binary:logistic",
+      "colsample_bytree": 0.85,
+      "enable_categorical": false,
+      "eval_metric": "logloss",
+      "learning_rate": 0.04,
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "missing": NaN,
+      "n_estimators": 150,
+      "n_jobs": 2,
+      "random_state": 2027,
+      "reg_lambda": 2,
+      "subsample": 0.85,
+      "tree_method": "hist"
+    }
+  },
+  "limitations": [
+    "same-cycle B03/B04 exploratory work",
+    "cross-sectional symptom classification; no clinical deployment",
+    "five test PSUs; weighted internal point metrics not population estimates or design-based CI",
+    "no external or temporal validation",
+    "self-report, missing outcome selection, unmeasured confounding",
+    "local-only model bundle"
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "xgboost": "3.1.3"
+  },
+  "executed_utc": "2026-12-26T04:22:35.825758+00:00"
+}
