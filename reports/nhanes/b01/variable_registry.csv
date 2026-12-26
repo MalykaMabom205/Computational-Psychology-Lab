@@ -1,0 +1,38 @@
+component,variable,label,documented_bins
+DEMO_J,SEQN,SEQN - Respondent sequence number,0
+DEMO_J,RIDAGEYR,RIDAGEYR - Age in years at screening,3
+DEMO_J,RIAGENDR,RIAGENDR - Gender,3
+DEMO_J,RIDRETH3,RIDRETH3 - Race/Hispanic origin w/ NH Asian,7
+DEMO_J,RIDSTATR,RIDSTATR - Interview/Examination status,3
+DEMO_J,DMDEDUC2,DMDEDUC2 - Education level - Adults 20+,8
+DEMO_J,INDHHIN2,INDHHIN2 - Annual household income,17
+DEMO_J,INDFMPIR,INDFMPIR - Ratio of family income to poverty,3
+DEMO_J,WTINT2YR,WTINT2YR - Full sample 2 year interview weight,2
+DEMO_J,WTMEC2YR,WTMEC2YR - Full sample 2 year MEC exam weight,3
+DEMO_J,SDMVSTRA,SDMVSTRA - Masked variance pseudo-stratum,2
+DEMO_J,SDMVPSU,SDMVPSU - Masked variance pseudo-PSU,2
+DPQ_J,SEQN,SEQN - Respondent sequence number,0
+DPQ_J,DPQ010,DPQ010 - Have little interest in doing things,7
+DPQ_J,DPQ020,"DPQ020 - Feeling down, depressed, or hopeless",7
+DPQ_J,DPQ030,DPQ030 - Trouble sleeping or sleeping too much,7
+DPQ_J,DPQ040,DPQ040 - Feeling tired or having little energy,7
+DPQ_J,DPQ050,DPQ050 - Poor appetite or overeating,7
+DPQ_J,DPQ060,DPQ060 - Feeling bad about yourself,7
+DPQ_J,DPQ070,DPQ070 - Trouble concentrating on things,7
+DPQ_J,DPQ080,DPQ080 - Moving or speaking slowly or too fast,7
+DPQ_J,DPQ090,DPQ090 - Thought you would be better off dead,7
+DPQ_J,DPQ100,DPQ100 - Difficulty these problems have caused,7
+SLQ_J,SEQN,SEQN - Respondent sequence number,0
+SLQ_J,SLD012,SLD012 - Sleep hours - weekdays or workdays,4
+SLQ_J,SLD013,SLD013 - Sleep hours - weekends,4
+SLQ_J,SLQ050,SLQ050 - Ever told doctor had trouble sleeping?,5
+PAQ_J,SEQN,SEQN - Respondent sequence number,0
+PAQ_J,PAQ605,PAQ605 - Vigorous work activity,5
+PAQ_J,PAQ650,PAQ650 - Vigorous recreational activities,5
+PAQ_J,PAQ665,PAQ665 - Moderate recreational activities,5
+PAQ_J,PAD680,PAD680 - Minutes sedentary activity,4
+MCQ_J,SEQN,SEQN - Respondent sequence number,0
+MCQ_J,MCQ010,MCQ010 - Ever been told you have asthma,5
+MCQ_J,MCQ160A,MCQ160a - Doctor ever said you had arthritis,5
+MCQ_J,MCQ160C,MCQ160c - Ever told you had coronary heart disease,5
+MCQ_J,MCQ220,MCQ220 - Ever told you had cancer or malignancy,5
