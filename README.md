@@ -27,7 +27,7 @@ Run the notebook in Google Colab (upload the notebook locally; Runtime → Run a
 
 Quality flags are for review only; no rows were deleted. There is no timing variable.
 
-## A02 — OCEAN scoring, preliminary psychometrics and SQL (executed)
+## A02 — OCEAN scoring, preliminary psychometrics and SQL (Colab verified)
 
 Six code cells executed on the original publisher archive, including live acquisition. All 50 codebook items matched official IPIP wording; 18 items reverse-scored for OCEAN (high N = neuroticism). 19,718 complete questionnaires, 985,950 response records, 98,595 respondent-trait view rows; strict and relaxed Python/SQL scores agree exactly to numerical tolerance, integrity and foreign keys passed. Preliminary alpha 0.794–0.892; not evidence of construct validity or measurement invariance. A01 counts reproduced, but historical A01 hash metadata unavailable at its linked path, so the publisher data/codebook hashes were newly pinned. No person-level exports.
 
@@ -36,11 +36,21 @@ Six code cells executed on the original publisher archive, including live acquis
 - [Schema](reports/ocean/a02/schema.sql) and [aggregate SQL](reports/ocean/a02/aggregate_queries.sql)
 - [Trait summary](reports/ocean/a02/trait_summary.csv), [preliminary reliability](reports/ocean/a02/preliminary_reliability.csv) and [sensitivity](reports/ocean/a02/sensitivity.csv)
 
-Run all in Colab. Do not publish the local SQLite database. A03 not started.
+Saved A02 Colab independently verified: all six code cells executed without errors. Do not publish the local SQLite database.
+
+## A03 — OCEAN statistical EDA and personality trait analysis (executed)
+
+All nine code cells executed on the pinned publisher release; A02 source hashes and all ten mean/SD checks matched. 19,718 complete profiles; strongest Pearson association E–A (r=0.3340); 10/10 pair tests and 15/15 unadjusted demographic tests pass separate Holm corrections. All reported demographic groups meet n≥100; no intersections. Excluding 26 constant responses changed means by at most 0.00112 and correlations by at most 0.00240. Exploratory sample associations, not causal, clinically validated, representative, or evidence of measurement invariance. Numeric zero p-values indicate underflow. No respondent-level exports.
+
+- [A03 notebook](notebooks/ocean/A03_OCEAN_Statistical_EDA_and_Trait_Analysis.ipynb)
+- [Audit](reports/ocean/a03/audit_summary.md) and [research metadata](reports/ocean/a03/research_metadata.json)
+- [Trait summary](reports/ocean/a03/trait_summary.csv), [correlations](reports/ocean/a03/trait_correlations.csv), [demographic tests](reports/ocean/a03/demographic_tests.csv), [mean sensitivity](reports/ocean/a03/sensitivity_means.csv)
+
+Run all in Colab to regenerate aggregate tables, four plots and ZIP. A04 not started.
 
 ## Planned stages
 
- 03: statistical EDA; 04: reliability and factor analysis; 05: clustering and stability; 06: fairness and explainability; 07: an aggregate-only educational Streamlit explorer; 08: report and reproducibility.
+04: reliability and factor analysis; 05: clustering and stability; 06: fairness and explainability; 07: an aggregate-only educational Streamlit explorer; 08: report and reproducibility.
 
 ## Ethics and scope
 
@@ -141,7 +151,7 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A02 executed; next A03–A08, then NSCH C01–C08.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A03 executed; next A04–A08, then NSCH C01–C08.
 
 ## Expanded research roadmap
 
