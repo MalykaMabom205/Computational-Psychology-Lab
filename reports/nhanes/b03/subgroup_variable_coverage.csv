@@ -1,0 +1,12 @@
+dimension,age_eligible_n,observed_group_n,weighted_group_available_pct
+Age,5533,5533,100.0
+Recorded sex,5533,5533,100.0
+Race/ethnicity,5533,5533,100.0
+Poverty ratio,5533,4799,89.11322006972651
+Education (20+),5265,5253,99.8837961502991
+Weekday sleep,5533,5489,99.42354613482007
+Vigorous recreation,5533,5533,100.0
+Moderate recreation,5533,5533,100.0
+Sedentary minutes,5533,5491,99.36333242476212
+Asthma history,5533,5527,99.9112589938702
+Coronary heart disease (20+),5265,5249,99.85879911754549
