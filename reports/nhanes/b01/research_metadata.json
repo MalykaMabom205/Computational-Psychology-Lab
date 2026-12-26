@@ -1,0 +1,115 @@
+{
+  "project": "Computational Psychology Lab",
+  "stage": "B01",
+  "cycle": "2017-2018",
+  "run_utc": "2026-12-26T02:38:31.892650+00:00",
+  "sources": [
+    {
+      "file": "DEMO_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.XPT",
+      "bytes": 3412720,
+      "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:28.033904+00:00"
+    },
+    {
+      "file": "DEMO_J.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm",
+      "bytes": 167262,
+      "sha256": "07f8f1e7f884fab180ccf53c705652de9d663833fdad85b0d759919c8464cde0",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:27.714145+00:00"
+    },
+    {
+      "file": "DPQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.XPT",
+      "bytes": 489280,
+      "sha256": "1c075f332e79736bd2360b41b0c10ed526883417e0b5996c407b1c564b01ca24",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:27.888025+00:00"
+    },
+    {
+      "file": "DPQ_J.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.htm",
+      "bytes": 42844,
+      "sha256": "b3fa83998fc07246dad7e5a463007e1cea2ce2f1c9971c0c988edc5a9f1bdc12",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:27.955878+00:00"
+    },
+    {
+      "file": "SLQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.XPT",
+      "bytes": 470560,
+      "sha256": "5486e1c51d56a959c94106d131a11b2e58bdec8ff30917ad7748917c6fa09f3a",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:27.950825+00:00"
+    },
+    {
+      "file": "SLQ_J.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.htm",
+      "bytes": 37776,
+      "sha256": "d151c434f7a24b086cb1858d64708c63e33a8e49e7d2f54c33d881c3ba66b6f4",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:30.597816+00:00"
+    },
+    {
+      "file": "PAQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.XPT",
+      "bytes": 799600,
+      "sha256": "048120aa3a5c8b5cd457ad3e13dfd62d728b12ea6644960e933ad374ec907e79",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:31.019267+00:00"
+    },
+    {
+      "file": "PAQ_J.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm",
+      "bytes": 57846,
+      "sha256": "0d14e3602706ae11d6e977470bcb5c2b42301ad28c144090f7298f41dd92d764",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:30.882921+00:00"
+    },
+    {
+      "file": "MCQ_J.XPT",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.XPT",
+      "bytes": 5420800,
+      "sha256": "79c50c805a377fcd61d44fae8b86a16af0a5741f8b1aeebda918d7d743c68f98",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:31.062190+00:00"
+    },
+    {
+      "file": "MCQ_J.htm",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm",
+      "bytes": 257835,
+      "sha256": "46e21d2184592135585af1999e603ce47b5685abbeb828858bb429fbe6f8ae44",
+      "acquisition": "official download",
+      "checked_at_utc": "2026-12-26T02:38:30.871283+00:00"
+    }
+  ],
+  "component_rows": {
+    "DEMO_J": 9254,
+    "DPQ_J": 5533,
+    "SLQ_J": 6161,
+    "PAQ_J": 5856,
+    "MCQ_J": 8897
+  },
+  "selected_variable_count": 37,
+  "codebook_frequency_bins_checked": 175,
+  "codebook_frequency_bins_discrepant": 0,
+  "adult_interview_n": 5856,
+  "adult_mec_n": 5533,
+  "complete_phq9_n": 5068,
+  "partial_phq9_n": 25,
+  "no_valid_phq9_n": 440,
+  "weight": "WTMEC2YR",
+  "strata": "SDMVSTRA",
+  "psu": "SDMVPSU",
+  "phq9_scoring_performed": false,
+  "population_estimates_performed": false,
+  "row_level_exported": false,
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  }
+}
