@@ -1,0 +1,4 @@
+method,k,silhouette,davies_bouldin,calinski_harabasz,avg_log_density,min_cluster_n,all_clusters_reportable,converged,eligible
+KMeans,2,0.1943208178274002,1.7919854281930994,1093.139001600738,,1968,True,True,True
+Ward,2,0.18332617486271308,1.739029097298014,976.1121312811766,,1303,True,True,True
+GMM,2,0.16979629203885452,2.0028048632961895,881.1375992286039,-6.890103408256606,1904,True,True,True
