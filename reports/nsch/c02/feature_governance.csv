@@ -1,0 +1,38 @@
+variable,role,meaning
+HHID,design_only,household PSU
+FIPSST,design_only,state of residence
+STRATUM,design_only,sampling stratum
+FWC,design_only,selected child final weight
+SC_AGE_YEARS,candidate_review_required,selected child age
+SC_SEX,candidate_review_required,reported sex
+SC_RACE_R,candidate_review_required,reported detailed race
+SC_HISPANIC_R,candidate_review_required,Hispanic origin
+SC_SEX_IF,audit_only,reported sex imputed
+SC_RACE_R_IF,audit_only,race imputed
+SC_HISPANIC_R_IF,audit_only,Hispanic origin imputed
+HIGRADE_TVIS,candidate_review_required,highest adult education
+FPL_IF,audit_only,poverty ratio imputed
+INSGAP,descriptive_only_temporal_ambiguity,insurance continuity past year
+INSTYPE,descriptive_only_temporal_ambiguity,insurance type
+K4Q01,descriptive_only_temporal_ambiguity,usual place for sick care
+K4Q04_R,descriptive_only_temporal_ambiguity,personal doctor or nurse
+K4Q27,descriptive_only_temporal_ambiguity,needed care not received past year
+K4Q22_R,descriptive_only_temporal_ambiguity,mental health professional treatment/need past year
+K4Q23,exclude_outcome_or_leakage,medication for emotion/concentration/behavior past year
+K2Q31D,exclude_outcome_or_leakage,ADHD medication current (ever ADHD branch)
+ADDTREAT,exclude_outcome_or_leakage,ADHD behavioral treatment past year (ever ADHD branch)
+K2Q31A,exclude_outcome_or_leakage,ADHD: ever provider told
+K2Q31B,exclude_outcome_or_leakage,"ADHD: current, asked if ever yes"
+K2Q31C,exclude_outcome_or_leakage,"ADHD: severity, asked if current yes"
+K2Q32A,exclude_outcome_or_leakage,depression: ever provider told
+K2Q32B,exclude_outcome_or_leakage,"depression: current, asked if ever yes"
+K2Q32C,exclude_outcome_or_leakage,"depression: severity, asked if current yes"
+K2Q33A,exclude_outcome_or_leakage,anxiety: ever provider told
+K2Q33B,exclude_outcome_or_leakage,"anxiety: current, asked if ever yes"
+K2Q33C,exclude_outcome_or_leakage,"anxiety: severity, asked if current yes"
+FPL_I1,candidate_review_required,family poverty ratio implicate 1
+FPL_I2,candidate_review_required,family poverty ratio implicate 2
+FPL_I3,candidate_review_required,family poverty ratio implicate 3
+FPL_I4,candidate_review_required,family poverty ratio implicate 4
+FPL_I5,candidate_review_required,family poverty ratio implicate 5
+FPL_I6,candidate_review_required,family poverty ratio implicate 6
