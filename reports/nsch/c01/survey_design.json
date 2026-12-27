@@ -1,0 +1,16 @@
+{
+  "records": 55162,
+  "unique_households": 55162,
+  "duplicate_households": 0,
+  "states_dc": 51,
+  "crossed_strata": 102,
+  "singleton_strata": 0,
+  "positive_finite_weights": 55162,
+  "sum_child_weights": 72177968.46359205,
+  "weight_min": 11.006689979,
+  "weight_median": 639.14732177,
+  "weight_max": 54078.402188,
+  "poverty_implicates": 6,
+  "poverty_imputed_n": 10601,
+  "kish_effective_n_weight_only": 13185.637578335565
+}
