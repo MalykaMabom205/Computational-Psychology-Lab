@@ -198,7 +198,7 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C04 executed.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C05 executed.
 
 ## Dataset C — National Survey of Children's Health (2023)
 
@@ -225,14 +225,21 @@ Personal C01 Colab run independently verified (seven cells, zero errors, source 
 - [C03 prevalence](reports/nsch/c03/prevalence.csv)
 - [C03 pooled poverty estimates](reports/nsch/c03/poverty_pooled.csv)
 
-**C04 executed:** all 13 code cells passed on official data, eight C03 prevalence/SE rows matched; 120 converged fits, six independent optimizer/covariance checks and three intercept prevalence/SE checks. Full design Taylor sandwich with six poverty implicates pooled; nine primary contrasts, eight Holm rejections at 0.05, 36 sensitivity contrasts, four exploratory associations. Below-100% FPL vs 400%+ adjusted OR: ADHD 1.47, depression 1.93, anxiety 1.38. Cross-sectional associations only; no diagnosis or causal claims. Personal C04 Colab run pending.
+**C04 Colab verified:** all 13 code cells passed on official data, eight C03 prevalence/SE rows matched; 120 converged fits, six independent optimizer/covariance checks and three intercept prevalence/SE checks. Full design Taylor sandwich with six poverty implicates pooled; nine primary contrasts, eight Holm rejections at 0.05, 36 sensitivity contrasts, four exploratory associations. Below-100% FPL vs 400%+ adjusted OR: ADHD 1.47, depression 1.93, anxiety 1.38. Cross-sectional associations only; no diagnosis or causal claims. Saved C04 Colab run verified: identical 13 code cells, no errors, 120 fits and aggregate results matched.
 
 - [C04 notebook](notebooks/nsch/C04_NSCH_Survey_Weighted_Regression_and_Statistical_Inference.ipynb)
 - [C04 aggregate audit](reports/nsch/c04/audit_summary.md)
 - [C04 primary hypotheses](reports/nsch/c04/primary_hypotheses.csv)
 - [C04 sensitivity](reports/nsch/c04/sensitivity.csv)
 
-No private faculty material, source microdata or person-level scores are committed. C05 next.
+**C05 executed:** 14 code cells passed on official data; 45,258 known current ADHD outcomes, 435 unknown excluded. Household-disjoint train/selection/calibration/test (24,891/6,789/6,789/6,789), nine candidates and three families. Random forest selected by weighted validation AP; weighted test ROC-AUC 0.6473, AP 0.1737, Brier 0.09034, baseline AP 0.1031. Independent calibration and threshold selection, conditional test-resampling intervals and poverty ablation. Modest same-cycle discrimination, no clinical or individual use; no external validation. Personal C05 Colab run pending.
+
+- [C05 notebook](notebooks/nsch/C05_NSCH_Predictive_Machine_Learning_and_Model_Validation.ipynb)
+- [C05 aggregate audit](reports/nsch/c05/audit_summary.md)
+- [C05 test metrics](reports/nsch/c05/test_metrics.csv)
+- [C05 feature governance](reports/nsch/c05/feature_governance.csv)
+
+No private faculty material, source microdata or person-level scores are committed. C06 next.
 
 ## Expanded research roadmap
 
