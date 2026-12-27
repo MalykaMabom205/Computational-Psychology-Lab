@@ -1,0 +1,150 @@
+{
+  "stage": "A08",
+  "source_repository": "MalykaMabom205/Computational-Psychology-Lab",
+  "source_ref": "main",
+  "source_artifact_count": 29,
+  "source_git_blobs": [
+    {
+      "path": "reports/ocean/a02/trait_summary.csv",
+      "git_blob_sha": "ca54695e4651a5768f9ecdf011efaaef1828ac3c"
+    },
+    {
+      "path": "reports/ocean/a03/trait_summary.csv",
+      "git_blob_sha": "eaa9b790829089f46e10758f925bfdbda9c02f8f"
+    },
+    {
+      "path": "reports/ocean/a03/trait_correlations.csv",
+      "git_blob_sha": "29130861fb0ebf45ff94faeacca953cbfbd98fd9"
+    },
+    {
+      "path": "reports/ocean/a03/sensitivity_means.csv",
+      "git_blob_sha": "fc6996c00ef22c966760e087c26d28869e786beb"
+    },
+    {
+      "path": "reports/ocean/a04/reliability.csv",
+      "git_blob_sha": "f9d19c630fe06b203fcf7eaa7de2f04d70f0ea66"
+    },
+    {
+      "path": "reports/ocean/a04/factor_model_metrics.csv",
+      "git_blob_sha": "57e68c4df147f4d928f99af9ec06bd7f03923dac"
+    },
+    {
+      "path": "reports/ocean/a04/factor_stability.csv",
+      "git_blob_sha": "d05a627a005b3327fd52733ea35ff1b901109d5a"
+    },
+    {
+      "path": "reports/ocean/a05/cluster_profiles.csv",
+      "git_blob_sha": "40abab418451b9d68cd73486ef6feccbd12fe41f"
+    },
+    {
+      "path": "reports/ocean/a05/heldout_metrics.csv",
+      "git_blob_sha": "4bef793b90661824174990c54a28d0ed47950a0a"
+    },
+    {
+      "path": "reports/ocean/a05/validation_metrics.csv",
+      "git_blob_sha": "a4f957751964c99c41fc1d88cd7293dcc0ab0889"
+    },
+    {
+      "path": "reports/ocean/a05/stability_summary.csv",
+      "git_blob_sha": "0e06cc874dbe65036e1f11d165219249f7fbb8b2"
+    },
+    {
+      "path": "reports/ocean/a05/continuous_null_summary.csv",
+      "git_blob_sha": "1e8992dfbfdcd2988246d71da660905435769769"
+    },
+    {
+      "path": "reports/ocean/a05/representation_comparison.csv",
+      "git_blob_sha": "ac4bd96d212aed032bf712e1225ad8a7ecc52a12"
+    },
+    {
+      "path": "reports/ocean/a06/subgroup_representation.csv",
+      "git_blob_sha": "e977155e4b22c48122d02c8157907b673c619e29"
+    },
+    {
+      "path": "reports/ocean/a06/subgroup_reliability.csv",
+      "git_blob_sha": "fc6301dca485bf98b8e244c1b87d413f871e2bf4"
+    },
+    {
+      "path": "reports/ocean/a06/permutation_summary.csv",
+      "git_blob_sha": "8f95a9f4785ed59d1818dbc56582f6c5d3f31ae1"
+    },
+    {
+      "path": "reports/ocean/a06/feature_ablation.csv",
+      "git_blob_sha": "8879e1d1d5cd73bde814fc519e40f7d0e7a6144d"
+    },
+    {
+      "path": "reports/ocean/a06/research_metadata.json",
+      "git_blob_sha": "11710df8b88e694f7e2eed842b4e95bce48839ed"
+    },
+    {
+      "path": "reports/ocean/a06/audit_summary.md",
+      "git_blob_sha": "72d5fcb57facacf88b5ba360cf6a667f626764a1"
+    },
+    {
+      "path": "reports/ocean/a02/research_metadata.json",
+      "git_blob_sha": "12b7cb5896eefc7da41789542ae747b1614fccba"
+    },
+    {
+      "path": "apps/ocean/source_verification.json",
+      "git_blob_sha": "3f5a5940f2faedf14b53e45dc05f9c9f7176a00f"
+    },
+    {
+      "path": "apps/ocean/test_results.json",
+      "git_blob_sha": "ec86a8cc8b7ad4d2b80b47d2ff52ff25390bb145"
+    },
+    {
+      "path": "reports/ocean/a03/demographic_tests.csv",
+      "git_blob_sha": "52d1435cfe69293d82836d5f939bf0a411bfd85c"
+    },
+    {
+      "path": "reports/ocean/a04/parallel_analysis.csv",
+      "git_blob_sha": "f0f5cabb8656d91004f9331ca217ae4792f49709"
+    },
+    {
+      "path": "reports/ocean/a05/research_metadata.json",
+      "git_blob_sha": "46c9ab5d11e9220cb0ad68375c75840991fdc99d"
+    },
+    {
+      "path": "reports/ocean/a04/research_metadata.json",
+      "git_blob_sha": "cb0edeef89866064f42145d852103d348568d0a8"
+    },
+    {
+      "path": "reports/ocean/a03/research_metadata.json",
+      "git_blob_sha": "6f96c3b3679355fe176794446e83c1ec574778f5"
+    },
+    {
+      "path": "reports/ocean/a06/geometric_explanation.csv",
+      "git_blob_sha": "e748b2c35cd1d0cebef0d8ac7cc15d096c3853b3"
+    },
+    {
+      "path": "reports/ocean/a06/subgroup_ablation.csv",
+      "git_blob_sha": "a592da72a93aef20bdd8464de8b4932d934d2c9c"
+    }
+  ],
+  "publisher_hashes": {
+    "archive_sha256": "67953298d75d3279d0486e7f4ec0195efc26a9e790b15e511cbcf4551751ba53",
+    "data_sha256": "05c05fbcd9f946a121a71e710db9f580d1a1b0b289521a93c4fe840c61487e0d",
+    "codebook_sha256": "ca4921264d18457e69098c8bfe91f54f56cda75cc09c730f62e1c4c7c2686909"
+  },
+  "a07_saved_colab": {
+    "executed": 5,
+    "errors": 0,
+    "hashes": 20,
+    "app_tests": 16
+  },
+  "checks": {
+    "source_hashes": true,
+    "cohort_and_score_parity": true,
+    "psychometric_and_clustering_parity": true,
+    "suppression_preserved": true,
+    "app_test_result_parity": true
+  },
+  "respondent_level_exports": false,
+  "scope": "aggregate synthesis; not new participant-level analysis or external validation",
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  }
+}
