@@ -198,18 +198,27 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C01 executed.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C02 executed.
 
 ## Dataset C — National Survey of Children's Health (2023)
 
-**C01 executed:** corrected Census 2023e topical Stata public-use release; all seven notebook code cells executed on live official files. Five pinned official source hashes matched, 55,162 records and 456 source fields, 37 selected definitions verified against the codebook, 55,162 unique household PSUs, 102 crossed FIPSST × STRATUM strata (zero singleton), all 55,162 positive finite FWC weights, six separate poverty imputations (10,601 flagged imputed). Eight skip-rule checks and all 24 published frequency bins matched, including rounded weighted totals. Audit counts, not prevalence or diagnoses. Preserve design rows, missingness categories and all six implicates for C02; no respondent-level exports.
+**C01 Colab verified:** corrected Census 2023e topical Stata public-use release; all seven notebook code cells executed on live official files. Five pinned official source hashes matched, 55,162 records and 456 source fields, 37 selected definitions verified against the codebook, 55,162 unique household PSUs, 102 crossed FIPSST × STRATUM strata (zero singleton), all 55,162 positive finite FWC weights, six separate poverty imputations (10,601 flagged imputed). Eight skip-rule checks and all 24 published frequency bins matched, including rounded weighted totals. Audit counts, not prevalence or diagnoses. Preserve design rows, missingness categories and all six implicates for C02; no respondent-level exports.
 
 - [C01 notebook](notebooks/nsch/C01_NSCH_Data_Acquisition_and_Audit.ipynb)
 - [Audit summary](reports/nsch/c01/audit_summary.md) and [research metadata](reports/nsch/c01/research_metadata.json)
 - [Variable dictionary](reports/nsch/c01/variable_dictionary.csv), [missingness](reports/nsch/c01/missingness.csv), [survey design](reports/nsch/c01/survey_design.json), [skip logic](reports/nsch/c01/skip_logic.csv) and [frequency parity](reports/nsch/c01/published_frequency_parity.csv)
 - [Official release](https://www.census.gov/programs-surveys/nsch/data/datasets/nsch2023.html)
 
-Run all in Colab for aggregate ZIP and three figures; personal C01 run pending. No private faculty material, source microdata or person-level scores are committed. C02 next.
+Personal C01 Colab run independently verified (seven cells, zero errors, source and audit checks matched).
+
+**C02 executed:** 55,162 design rows retained; 45,693 children ages 3–17 in the primary outcome domain. Current ADHD, depression and anxiety outcomes preserve explicit unknowns; six poverty implicates maintained independently. Seven code cells passed against official source files, four C01 aggregate hashes matched, 24 frequency bins matched; SQLite integrity and four negative constraint checks passed, with zero Python–SQL discrepancies. No prevalence estimates or diagnoses asserted. Personal C02 Colab run pending.
+
+- [C02 notebook](notebooks/nsch/C02_NSCH_Data_Integration_Outcome_Definition_and_SQL.ipynb)
+- [C02 aggregate audit](reports/nsch/c02/audit_summary.md)
+- [C02 SQL schema](reports/nsch/c02/schema.sql)
+- [C02 SQL verification](reports/nsch/c02/sql_verification.json)
+
+No private faculty material, source microdata or person-level scores are committed. C03 next.
 
 ## Expanded research roadmap
 
