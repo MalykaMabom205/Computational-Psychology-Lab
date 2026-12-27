@@ -1,0 +1,64 @@
+{
+  "stage": "C05",
+  "year": 2023,
+  "source_hash_checks": [
+    {
+      "file": "topical.zip",
+      "url": "https://www2.census.gov/programs-surveys/nsch/datasets/2023/nsch_2023e_topical_Stata.zip",
+      "sha256": "61c8cc0366e7ef07e934dba290b99895b86e39c493d06ab09081a42948d5be1a",
+      "bytes": 6583004
+    },
+    {
+      "file": "codebook.pdf",
+      "url": "https://www2.census.gov/programs-surveys/nsch/technical-documentation/codebook/2023-NSCH-Topical-Variable-List.pdf",
+      "sha256": "47c27bea39c099f9eaaafd33d3ed1c7460ac8f6fdbed0430225b306336a3d7c6",
+      "bytes": 3023675
+    },
+    {
+      "file": "imputation.pdf",
+      "url": "https://www2.census.gov/programs-surveys/nsch/technical-documentation/methodology/NSCH-Analysis-with-Imputed-Data-Guide.pdf",
+      "sha256": "39a1c695e086ae5b5b989cffcb9bb3d9ed36182b81c16cc09986133d5b6f1993",
+      "bytes": 402360
+    }
+  ],
+  "c04_metadata_git_blob": "18fc34ad0f2e1e0d830a00613fd1a1c4dbadbbb1",
+  "c04_colab_verified_cells": 13,
+  "full_n": 55162,
+  "eligible_known_adhd_n": 45258,
+  "unknown_excluded_n": 435,
+  "seed": 2023,
+  "splits": {
+    "train": 24891,
+    "selection": 6789,
+    "calibration": 6789,
+    "test": 6789
+  },
+  "selected_family": "Random forest",
+  "selected_param": 4,
+  "selection_weighted_ap": 0.17983344360213094,
+  "test_weighted_ap": 0.17369309915533165,
+  "test_weighted_roc_auc": 0.6473272406881854,
+  "test_weighted_brier": 0.09033965484678622,
+  "threshold": 0.085,
+  "features": [
+    "age_years",
+    "reported_sex",
+    "adult_education",
+    "reported_poverty_band"
+  ],
+  "all_family_parameters": {
+    "Logistic regression": 1.0,
+    "Random forest": 4,
+    "XGBoost": 2
+  },
+  "test_evaluation": "same-cycle, FWC-weighted point metrics, no external validation",
+  "respondent_exports": false,
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0",
+    "xgboost": "3.5.0"
+  },
+  "limitations": "retrospective caregiver-reported label; limited demographics; sensitive attributes/proxies; unmeasured confounding; no diagnosis or use on individual children; no temporal or external validation"
+}
