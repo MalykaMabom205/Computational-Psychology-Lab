@@ -1,0 +1,38 @@
+variable,domain,meaning,valid_contract,codebook_pdf_page
+HHID,design,household PSU,unique nonmissing,30
+FIPSST,design,state of residence,51 categories,23
+STRATUM,design,sampling stratum,"1,2A",69
+FWC,design,selected child final weight,positive finite,26
+SC_AGE_YEARS,demographic,selected child age,0–17,63
+SC_SEX,demographic,reported sex,"1,2",66
+SC_RACE_R,demographic,reported detailed race,"1,2,3,4,5,7",66
+SC_HISPANIC_R,demographic,Hispanic origin,"1,2",63
+SC_SEX_IF,imputation_flag,reported sex imputed,"0,1",66
+SC_RACE_R_IF,imputation_flag,race imputed,"0,1",66
+SC_HISPANIC_R_IF,imputation_flag,Hispanic origin imputed,"0,1",64
+HIGRADE_TVIS,socioeconomic,highest adult education,"1,2,3,4",30
+FPL_IF,imputation_flag,poverty ratio imputed,"0,1",24
+INSGAP,access,insurance continuity past year,"1,2,3",33
+INSTYPE,access,insurance type,"1,2,3,5",33
+K4Q01,access,usual place for sick care,"1,2",44
+K4Q04_R,access,personal doctor or nurse,"1,2,3",44
+K4Q27,access,needed care not received past year,"1,2",45
+K4Q22_R,access,mental health professional treatment/need past year,"1,2,3",44
+K4Q23,treatment,medication for emotion/concentration/behavior past year,"1,2",44
+K2Q31D,treatment,ADHD medication current (ever ADHD branch),"1,2",37
+ADDTREAT,treatment,ADHD behavioral treatment past year (ever ADHD branch),"1,2",7
+K2Q31A,condition,ADHD: ever provider told,"1,2",37
+K2Q31B,condition,"ADHD: current, asked if ever yes","1,2",37
+K2Q31C,condition,"ADHD: severity, asked if current yes","1,2,3",37
+K2Q32A,condition,depression: ever provider told,"1,2",38
+K2Q32B,condition,"depression: current, asked if ever yes","1,2",38
+K2Q32C,condition,"depression: severity, asked if current yes","1,2,3",38
+K2Q33A,condition,anxiety: ever provider told,"1,2",38
+K2Q33B,condition,"anxiety: current, asked if ever yes","1,2",38
+K2Q33C,condition,"anxiety: severity, asked if current yes","1,2,3",38
+FPL_I1,socioeconomic,family poverty ratio implicate 1,50–400 (bounded percent),24
+FPL_I2,socioeconomic,family poverty ratio implicate 2,50–400 (bounded percent),24
+FPL_I3,socioeconomic,family poverty ratio implicate 3,50–400 (bounded percent),24
+FPL_I4,socioeconomic,family poverty ratio implicate 4,50–400 (bounded percent),24
+FPL_I5,socioeconomic,family poverty ratio implicate 5,50–400 (bounded percent),24
+FPL_I6,socioeconomic,family poverty ratio implicate 6,50–400 (bounded percent),24
