@@ -198,7 +198,7 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C02 executed.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C03 executed.
 
 ## Dataset C — National Survey of Children's Health (2023)
 
@@ -211,14 +211,21 @@ Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggreg
 
 Personal C01 Colab run independently verified (seven cells, zero errors, source and audit checks matched).
 
-**C02 executed:** 55,162 design rows retained; 45,693 children ages 3–17 in the primary outcome domain. Current ADHD, depression and anxiety outcomes preserve explicit unknowns; six poverty implicates maintained independently. Seven code cells passed against official source files, four C01 aggregate hashes matched, 24 frequency bins matched; SQLite integrity and four negative constraint checks passed, with zero Python–SQL discrepancies. No prevalence estimates or diagnoses asserted. Personal C02 Colab run pending.
+**C02 Colab verified:** 55,162 design rows retained; 45,693 children ages 3–17 in the primary outcome domain. Current ADHD, depression and anxiety outcomes preserve explicit unknowns; six poverty implicates maintained independently. Seven code cells passed against official source files, four C01 aggregate hashes matched, 24 frequency bins matched; SQLite integrity and four negative constraint checks passed, with zero Python–SQL discrepancies. No prevalence estimates or diagnoses asserted. Saved C02 Colab run verified: all seven code cells, no errors, original code matched, outcome audit and SQL results matched.
 
 - [C02 notebook](notebooks/nsch/C02_NSCH_Data_Integration_Outcome_Definition_and_SQL.ipynb)
 - [C02 aggregate audit](reports/nsch/c02/audit_summary.md)
 - [C02 SQL schema](reports/nsch/c02/schema.sql)
 - [C02 SQL verification](reports/nsch/c02/sql_verification.json)
 
-No private faculty material, source microdata or person-level scores are committed. C03 next.
+**C03 executed:** 11 code cells passed against live official data; all 12 C02 audit rows matched; 12 independent Taylor point/variance checks passed. Full 55,162 household PSUs and 102 crossed strata retained; 45,693 children ages 3–17. Weighted complete-response prevalence: ADHD 10.54%, depression 4.21%, anxiety 10.86%, any current 17.93%. Six poverty implicates pooled; subgroup reliability flags and suppression, co-occurrence, healthcare access and missingness bounds. Descriptive caregiver reports only; no causal inference or independent survey-package parity. Personal C03 Colab run pending.
+
+- [C03 notebook](notebooks/nsch/C03_NSCH_Survey_Weighted_Epidemiology_and_Statistical_EDA.ipynb)
+- [C03 aggregate audit](reports/nsch/c03/audit_summary.md)
+- [C03 prevalence](reports/nsch/c03/prevalence.csv)
+- [C03 pooled poverty estimates](reports/nsch/c03/poverty_pooled.csv)
+
+No private faculty material, source microdata or person-level scores are committed. C04 next.
 
 ## Expanded research roadmap
 
