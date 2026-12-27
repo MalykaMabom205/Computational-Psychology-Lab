@@ -1,0 +1,12 @@
+{
+  "aggregate_git_blobs_verified": 20,
+  "a02_a03_scoring_parity": true,
+  "a05_a06_silhouette_parity": true,
+  "suppression_preserved": true,
+  "respondent_level_exports": false,
+  "a06_colab_verified": {
+    "code_cells": 10,
+    "executed": 10,
+    "errors": 0
+  }
+}
