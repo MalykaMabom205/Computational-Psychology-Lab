@@ -68,7 +68,7 @@ All nine code cells executed on the pinned original archive; 10/10 A02 mean/SD p
 
 Saved A05 Colab independently verified: all nine code cells executed without errors and aggregate audit matched.
 
-## A06 — OCEAN responsible AI, fairness and explainability (executed)
+## A06 — OCEAN responsible AI, fairness and explainability (Colab verified)
 
 All ten code cells executed on the pinned publisher archive. A05 cluster counts, ten profile means and both silhouettes reproduced; held-out silhouette 0.1943. Eight subgroup domains reportable, two suppressed (minimum 100 per cluster cell). Reliability bootstrap and 200 exploratory conditional item-response tests (99 Holm-significant; 18 also meet absolute effect ≥0.20). Extraversion led permutation assignment flips (22.37%) and its ablation had lowest held-out ARI (0.4713). These are descriptive, same-sample robustness and geometric explanations, not formal DIF, measurement invariance, supervised error metrics or fairness certification. No respondent-level exports.
 
@@ -76,11 +76,22 @@ All ten code cells executed on the pinned publisher archive. A05 cluster counts,
 - [Audit](reports/ocean/a06/audit_summary.md) and [metadata](reports/ocean/a06/research_metadata.json)
 - [Representation](reports/ocean/a06/subgroup_representation.csv), [reliability](reports/ocean/a06/subgroup_reliability.csv), [conditional item screen](reports/ocean/a06/conditional_item_screen.csv), [permutation](reports/ocean/a06/permutation_summary.csv), [ablation](reports/ocean/a06/feature_ablation.csv)
 
-Run all in Colab to regenerate the aggregate ZIP and four figures. Personal Colab execution pending; A07 planned.
+Saved A06 Colab independently verified: all ten code cells executed without errors, pinned source and A05 reproduction checks passed, and aggregate audit matched.
+
+## A07 — OCEAN interactive research dashboard (executed)
+
+All five notebook code cells executed; 20 aggregate Git blob hashes and score/model parity verified; suppression preserved. All 16 Streamlit AppTest navigation/widget checks passed across seven research sections. Local server health endpoint returned OK. The app displays data quality, five-trait quantile summaries and fixed fictional radar profiles, correlations, psychometrics, clustering, demographic robustness, feature ablation and provenance. No personal input, participant records, trained model binaries or private faculty research. Not a clinical tool or live deployment.
+
+- [A07 notebook](notebooks/ocean/A07_OCEAN_Interactive_Research_Dashboard.ipynb)
+- [Streamlit app](apps/ocean/app.py)
+- [Setup instructions](apps/ocean/README.md)
+- [Source verification](apps/ocean/source_verification.json) and [test results](apps/ocean/test_results.json)
+
+Run all in Colab to regenerate the downloadable app ZIP. Locally, from the repository root: `python -m pip install -r apps/ocean/requirements.txt`, then `python -m streamlit run apps/ocean/app.py`. Keep the repository private. Personal Colab run pending; A08 planned.
 
 ## Planned stages
 
-07: an aggregate-only educational Streamlit explorer; 08: report and reproducibility.
+08: report and reproducibility.
 
 ## Ethics and scope
 
@@ -181,7 +192,7 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A06 executed; next A07–A08, then NSCH C01–C08.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A07 executed; next A08, then NSCH C01–C08.
 
 ## Expanded research roadmap
 
