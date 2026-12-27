@@ -1,0 +1,9 @@
+feature,source,role,reason
+age_years,SC_AGE_YEARS,include,survey age; no diagnosis
+reported_sex,SC_SEX + SC_SEX_IF,include,imputed sex set Unknown; sensitive
+adult_education,HIGRADE_TVIS,include,supplied recode; possible imputation and proxy
+reported_poverty_band,FPL_I1 and FPL_IF,include,verified identical observed bands across all six; imputed set Unknown
+race/ethnicity,"SC_RACE_R, SC_HISPANIC_R",audit only,no training
+clinical outcomes and treatment,condition/treatment items,exclude,direct or proxy leakage
+healthcare access,access fields,exclude,temporal ambiguity
+survey design,"HHID, FWC, FIPSST, STRATUM",design only,not predictors
