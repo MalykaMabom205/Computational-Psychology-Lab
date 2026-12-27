@@ -1,0 +1,9 @@
+condition,followup,expected_logical_skips,actual_logical_skips,mismatch_n
+31,current,49101,49101,0
+31,severity,49422,49422,0
+32,current,52029,52029,0
+32,severity,52587,52587,0
+33,current,48205,48205,0
+33,severity,48790,48790,0
+31,K2Q31D,49101,49101,0
+31,ADDTREAT,49101,49101,0
