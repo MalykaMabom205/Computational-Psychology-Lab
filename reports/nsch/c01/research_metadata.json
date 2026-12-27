@@ -1,0 +1,71 @@
+{
+  "stage": "C01",
+  "survey_year": 2023,
+  "release": "corrected topical Stata 2023e, December 2025 rerelease documented by Census",
+  "official_release_page": "https://www.census.gov/programs-surveys/nsch/data/datasets/nsch2023.html",
+  "sources": [
+    {
+      "file": "topical.zip",
+      "url": "https://www2.census.gov/programs-surveys/nsch/datasets/2023/nsch_2023e_topical_Stata.zip",
+      "sha256": "61c8cc0366e7ef07e934dba290b99895b86e39c493d06ab09081a42948d5be1a",
+      "bytes": 6583004
+    },
+    {
+      "file": "codebook.pdf",
+      "url": "https://www2.census.gov/programs-surveys/nsch/technical-documentation/codebook/2023-NSCH-Topical-Variable-List.pdf",
+      "sha256": "47c27bea39c099f9eaaafd33d3ed1c7460ac8f6fdbed0430225b306336a3d7c6",
+      "bytes": 3023675
+    },
+    {
+      "file": "frequencies.pdf",
+      "url": "https://www2.census.gov/programs-surveys/nsch/technical-documentation/codebook/NSCH_2023_Topical_Frequencies.pdf",
+      "sha256": "2468fb8c5b94f16f2450a9d8b49b754aed57b486c0e618ec25e72a5d6ffd678f",
+      "bytes": 4099623
+    },
+    {
+      "file": "faq.pdf",
+      "url": "https://www2.census.gov/programs-surveys/nsch/technical-documentation/methodology/2023-NSCH-FAQs.pdf",
+      "sha256": "0da2abfabbf03221c69a61df9b2e4c309d2912af5628f05065191f1546d96e35",
+      "bytes": 592700
+    },
+    {
+      "file": "imputation.pdf",
+      "url": "https://www2.census.gov/programs-surveys/nsch/technical-documentation/methodology/NSCH-Analysis-with-Imputed-Data-Guide.pdf",
+      "sha256": "39a1c695e086ae5b5b989cffcb9bb3d9ed36182b81c16cc09986133d5b6f1993",
+      "bytes": 402360
+    }
+  ],
+  "dta_sha256": "9ff72c95d8f6cf341d159d957c254360152f2701bb8b6504dacb05d39754d1e3",
+  "full_rows": 55162,
+  "full_columns": 456,
+  "selected_fields": 37,
+  "frequency_bins_matched": 24,
+  "skip_checks_passed": 8,
+  "survey_design": {
+    "records": 55162,
+    "unique_households": 55162,
+    "duplicate_households": 0,
+    "states_dc": 51,
+    "crossed_strata": 102,
+    "singleton_strata": 0,
+    "positive_finite_weights": 55162,
+    "sum_child_weights": 72177968.46359205,
+    "weight_min": 11.006689979,
+    "weight_median": 639.14732177,
+    "weight_max": 54078.402188,
+    "poverty_implicates": 6,
+    "poverty_imputed_n": 10601,
+    "kish_effective_n_weight_only": 13185.637578335565
+  },
+  "scope": "audit only; no weighted prevalence or model",
+  "privacy": "aggregate only; no respondent-level exports",
+  "source_date_utc": "2026-12-27T04:17:16.533977+00:00",
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "pypdf": "6.21.4"
+  },
+  "next": "C02 harmonization, outcome eligibility, multiple imputation and SQL with design retained"
+}
