@@ -89,7 +89,7 @@ All five notebook code cells executed; 20 aggregate Git blob hashes and score/mo
 
 Run all in Colab to regenerate the downloadable app ZIP. Locally, from the repository root: `python -m pip install -r apps/ocean/requirements.txt`, then `python -m streamlit run apps/ocean/app.py`. Keep the repository private. Saved A07 Colab independently verified: all five code cells executed without errors, 20 aggregate source hashes verified, 16 AppTest checks passed, and ZIP produced.
 
-## A08 — OCEAN research report and reproducibility (executed)
+## A08 — OCEAN research report and reproducibility (Colab verified)
 
 All four notebook code cells executed. All 29 pinned aggregate Git blob hashes matched; cohort, scoring, model, suppression and A07 test parity verified. Six-page report, editable Markdown, four aggregate figures and provenance ZIP generated. Core conclusion: stable two-cluster K-means separation was weak and comparable to continuous null; no compelling evidence for fixed natural personality types. Exploratory synthesis of A01–A07, not new respondent-level analysis, external validation or peer-reviewed research.
 
@@ -97,7 +97,7 @@ All four notebook code cells executed. All 29 pinned aggregate Git blob hashes m
 - [Research report](reports/ocean/a08/A08_OCEAN_Research_Report.md)
 - [Research provenance](reports/ocean/a08/research_provenance.json)
 
-Run all in Colab to recreate the complete report package from the frozen aggregate snapshot. No credentials, respondent-level records, model binaries or private academic materials. A01–A08 executed; personal A08 Colab run pending. NSCH C01 is next.
+Run all in Colab to recreate the complete report package from the frozen aggregate snapshot. No credentials, respondent-level records, model binaries or private academic materials. A01–A08 complete; saved personal A08 Colab independently verified (four cells, 29 hashes, six-page PDF and ZIP).
 
 ## Ethics and scope
 
@@ -198,7 +198,18 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 executed; next NSCH C01–C08.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C01 executed.
+
+## Dataset C — National Survey of Children's Health (2023)
+
+**C01 executed:** corrected Census 2023e topical Stata public-use release; all seven notebook code cells executed on live official files. Five pinned official source hashes matched, 55,162 records and 456 source fields, 37 selected definitions verified against the codebook, 55,162 unique household PSUs, 102 crossed FIPSST × STRATUM strata (zero singleton), all 55,162 positive finite FWC weights, six separate poverty imputations (10,601 flagged imputed). Eight skip-rule checks and all 24 published frequency bins matched, including rounded weighted totals. Audit counts, not prevalence or diagnoses. Preserve design rows, missingness categories and all six implicates for C02; no respondent-level exports.
+
+- [C01 notebook](notebooks/nsch/C01_NSCH_Data_Acquisition_and_Audit.ipynb)
+- [Audit summary](reports/nsch/c01/audit_summary.md) and [research metadata](reports/nsch/c01/research_metadata.json)
+- [Variable dictionary](reports/nsch/c01/variable_dictionary.csv), [missingness](reports/nsch/c01/missingness.csv), [survey design](reports/nsch/c01/survey_design.json), [skip logic](reports/nsch/c01/skip_logic.csv) and [frequency parity](reports/nsch/c01/published_frequency_parity.csv)
+- [Official release](https://www.census.gov/programs-surveys/nsch/data/datasets/nsch2023.html)
+
+Run all in Colab for aggregate ZIP and three figures; personal C01 run pending. No private faculty material, source microdata or person-level scores are committed. C02 next.
 
 ## Expanded research roadmap
 
