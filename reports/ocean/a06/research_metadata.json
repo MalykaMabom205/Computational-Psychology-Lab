@@ -1,0 +1,47 @@
+{
+  "stage": "A06",
+  "source_url": "https://openpsychometrics.org/_rawdata/BIG5.zip",
+  "data_sha256": "05c05fbcd9f946a121a71e710db9f580d1a1b0b289521a93c4fe840c61487e0d",
+  "codebook_sha256": "ca4921264d18457e69098c8bfe91f54f56cda75cc09c730f62e1c4c7c2686909",
+  "archive_sha256": "67953298d75d3279d0486e7f4ec0195efc26a9e790b15e511cbcf4551751ba53",
+  "cohort_n": 19718,
+  "train_n": 11830,
+  "validation_n": 3944,
+  "heldout_n": 3944,
+  "seed": 20261227,
+  "a05_replication": {
+    "cluster_counts_matched": true,
+    "profile_means_matched": 10,
+    "silhouettes_matched": 2
+  },
+  "heldout_silhouette": 0.1943208178274002,
+  "minimum_cell_n": 100,
+  "representation_reportable": 8,
+  "representation_suppressed": 2,
+  "reliability_bootstraps": 200,
+  "conditional_item_tests": 200,
+  "conditional_holm_significant": 99,
+  "conditional_practical_flag": 18,
+  "permutation_reps_per_trait": 30,
+  "top_flip_trait": "E",
+  "top_flip_mean": 0.22368154158215012,
+  "least_stable_ablation_trait": "E",
+  "least_stable_ablation_ari": 0.4713028515382564,
+  "respondent_level_exports": false,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "limitations": [
+    "no ground truth or clinical outcome",
+    "same previously examined convenience sample",
+    "descriptive subgroup associations",
+    "linear rest-score screen not ordinal DIF or invariance",
+    "permutation disrupts correlations",
+    "no external validation"
+  ],
+  "timestamp_utc": "2026-12-26T23:58:43.544252+00:00"
+}
