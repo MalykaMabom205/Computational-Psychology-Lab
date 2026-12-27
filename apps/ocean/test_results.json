@@ -1,0 +1,28 @@
+{
+  "passed": 16,
+  "checks": [
+    "Overview",
+    "Trait explorer",
+    "Trait choice",
+    "Fictional radar choice",
+    "Correlations",
+    "Spearman heatmap",
+    "Psychometrics",
+    "Reliability subset",
+    "Clustering",
+    "GMM validation curve",
+    "Ward validation curve",
+    "Robustness & fairness",
+    "Native English subgroup",
+    "Age band subgroup",
+    "Subgroup trait",
+    "Methods & provenance"
+  ],
+  "versions": {
+    "streamlit": "1.48.1",
+    "pandas": "2.2.3",
+    "altair": "5.5.0",
+    "matplotlib": "3.10.8"
+  },
+  "scope": "Streamlit AppTest; not a live deployment"
+}
