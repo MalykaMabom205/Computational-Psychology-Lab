@@ -78,7 +78,7 @@ All ten code cells executed on the pinned publisher archive. A05 cluster counts,
 
 Saved A06 Colab independently verified: all ten code cells executed without errors, pinned source and A05 reproduction checks passed, and aggregate audit matched.
 
-## A07 — OCEAN interactive research dashboard (executed)
+## A07 — OCEAN interactive research dashboard (Colab verified)
 
 All five notebook code cells executed; 20 aggregate Git blob hashes and score/model parity verified; suppression preserved. All 16 Streamlit AppTest navigation/widget checks passed across seven research sections. Local server health endpoint returned OK. The app displays data quality, five-trait quantile summaries and fixed fictional radar profiles, correlations, psychometrics, clustering, demographic robustness, feature ablation and provenance. No personal input, participant records, trained model binaries or private faculty research. Not a clinical tool or live deployment.
 
@@ -87,11 +87,17 @@ All five notebook code cells executed; 20 aggregate Git blob hashes and score/mo
 - [Setup instructions](apps/ocean/README.md)
 - [Source verification](apps/ocean/source_verification.json) and [test results](apps/ocean/test_results.json)
 
-Run all in Colab to regenerate the downloadable app ZIP. Locally, from the repository root: `python -m pip install -r apps/ocean/requirements.txt`, then `python -m streamlit run apps/ocean/app.py`. Keep the repository private. Personal Colab run pending; A08 planned.
+Run all in Colab to regenerate the downloadable app ZIP. Locally, from the repository root: `python -m pip install -r apps/ocean/requirements.txt`, then `python -m streamlit run apps/ocean/app.py`. Keep the repository private. Saved A07 Colab independently verified: all five code cells executed without errors, 20 aggregate source hashes verified, 16 AppTest checks passed, and ZIP produced.
 
-## Planned stages
+## A08 — OCEAN research report and reproducibility (executed)
 
-08: report and reproducibility.
+All four notebook code cells executed. All 29 pinned aggregate Git blob hashes matched; cohort, scoring, model, suppression and A07 test parity verified. Six-page report, editable Markdown, four aggregate figures and provenance ZIP generated. Core conclusion: stable two-cluster K-means separation was weak and comparable to continuous null; no compelling evidence for fixed natural personality types. Exploratory synthesis of A01–A07, not new respondent-level analysis, external validation or peer-reviewed research.
+
+- [A08 Colab notebook](notebooks/ocean/A08_OCEAN_Research_Report_and_Reproducibility.ipynb)
+- [Research report](reports/ocean/a08/A08_OCEAN_Research_Report.md)
+- [Research provenance](reports/ocean/a08/research_provenance.json)
+
+Run all in Colab to recreate the complete report package from the frozen aggregate snapshot. No credentials, respondent-level records, model binaries or private academic materials. A01–A08 executed; personal A08 Colab run pending. NSCH C01 is next.
 
 ## Ethics and scope
 
@@ -192,8 +198,8 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A07 executed; next A08, then NSCH C01–C08.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 executed; next NSCH C01–C08.
 
 ## Expanded research roadmap
 
-See [ROADMAP.md](ROADMAP.md) for the unified plan: complete OCEAN and NSCH, then aggregate dashboard; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). Future datasets are planned only, with documented access and governance gates. Do not merge respondent records across studies.
+See [ROADMAP.md](ROADMAP.md) for the unified plan: OCEAN and NHANES executed; complete NSCH, then aggregate dashboard; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). Future datasets are planned only, with documented access and governance gates. Do not merge respondent records across studies.
