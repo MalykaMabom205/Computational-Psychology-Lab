@@ -1,0 +1,27 @@
+{
+  "row_counts": {
+    "child": 55162,
+    "survey_design": 55162,
+    "demographics": 55162,
+    "poverty_implicate": 330972,
+    "item": 18,
+    "response": 992916,
+    "condition_outcomes": 165486,
+    "analysis_full": 55162
+  },
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "negative_tests_passed": [
+    "invalid_age",
+    "foreign_key",
+    "bad_poverty",
+    "invalid_response"
+  ],
+  "outcome_status_rows_compared": 165486,
+  "child_outcome_rows_compared": 55162,
+  "poverty_values_and_bands_compared": 330972,
+  "design_rows_compared": 55162,
+  "discrepancies": 0,
+  "database_size_bytes": 73719808,
+  "database_exported": false
+}
