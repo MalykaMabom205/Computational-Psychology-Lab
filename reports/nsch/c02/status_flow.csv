@@ -1,0 +1,13 @@
+condition,status,n
+ADHD,never,39715
+ADHD,past_only,308
+ADHD,current,5235
+ADHD,unknown,435
+Depression,never,42604
+Depression,past_only,552
+Depression,current,2287
+Depression,unknown,250
+Anxiety,never,38827
+Anxiety,past_only,572
+Anxiety,current,5867
+Anxiety,unknown,427
