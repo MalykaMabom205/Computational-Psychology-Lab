@@ -1,0 +1,17 @@
+ever_token,current_token,status,current_flag
+1,1,current,1.0
+1,2,past_only,0.0
+1,.m,unknown,
+1,.l,unknown,
+2,1,unknown,
+2,2,unknown,
+2,.m,unknown,
+2,.l,never,0.0
+.m,1,unknown,
+.m,2,unknown,
+.m,.m,unknown,
+.m,.l,unknown,
+.l,1,unknown,
+.l,2,unknown,
+.l,.m,unknown,
+.l,.l,unknown,
