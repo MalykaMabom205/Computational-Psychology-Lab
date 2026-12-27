@@ -1,0 +1,5 @@
+family,metric,lower_2_5,upper_97_5,replicates,method
+Random forest,roc_auc,0.6079628914969443,0.6900890344375474,150,conditional stratified test resampling; not survey CI
+Random forest,average_precision,0.13899025864778342,0.22169321298613964,150,conditional stratified test resampling; not survey CI
+Random forest,AP minus baseline,0.042258321840256394,0.11322722321562809,150,conditional stratified test resampling; not survey CI
+Random forest,brier,0.08195942268660589,0.09857461346414244,150,conditional stratified test resampling; not survey CI
