@@ -1,0 +1,8 @@
+{
+  "implicates": 6,
+  "full_imputed_n": 10601,
+  "primary_imputed_n": 8860,
+  "primary_band_varies_n": 8345,
+  "full_band_varies_n": 9987,
+  "pooling_deferred_to_C03_C04": true
+}
