@@ -198,7 +198,7 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C06 executed.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C07 executed.
 
 ## Dataset C — National Survey of Children's Health (2023)
 
@@ -239,14 +239,21 @@ Personal C01 Colab run independently verified (seven cells, zero errors, source 
 - [C05 test metrics](reports/nsch/c05/test_metrics.csv)
 - [C05 feature governance](reports/nsch/c05/feature_governance.csv)
 
-**C06 executed:** all 16 cells passed; seven locked C05 metrics matched, threshold 0.085. Exact grouped Shapley on calibrated probability (16 coalitions, 24 independent orderings, 512 test observations, finite weighted training background), permutation importance, 20 supported and 10 suppressed subgroup rows, 56 conditional gap comparisons, six feature ablations. Reported-sex recall gap 48.71 percentage points; no-sex ablation reduced gap but also AP. Age 3–5 recall zero at locked threshold; no individual or clinical use. Personal C06 Colab run pending.
+**C06 Colab verified:** all 16 cells passed; seven locked C05 metrics matched, threshold 0.085. Exact grouped Shapley on calibrated probability (16 coalitions, 24 independent orderings, 512 test observations, finite weighted training background), permutation importance, 20 supported and 10 suppressed subgroup rows, 56 conditional gap comparisons, six feature ablations. Reported-sex recall gap 48.71 percentage points; no-sex ablation reduced gap but also AP. Age 3–5 recall zero at locked threshold; no individual or clinical use. Saved C06 Colab verified: 16 identical code cells, zero errors, displayed aggregate results matched.
 
 - [C06 notebook](notebooks/nsch/C06_NSCH_Explainable_AI_Fairness_and_Error_Analysis.ipynb)
 - [C06 aggregate audit](reports/nsch/c06/audit_summary.md)
 - [C06 subgroup metrics](reports/nsch/c06/subgroup_metrics.csv)
 - [C06 feature ablation](reports/nsch/c06/feature_ablation.csv)
 
-No private faculty material, source microdata or person-level scores are committed. C07 next.
+**C07 executed:** five code cells rebuilt an offline aggregate Streamlit dashboard; 28 source Git blob hashes, cross-stage parity and suppression checks verified; 27 integration checks passed across seven sections and alternate controls; local Streamlit health endpoint returned OK. No external hosting or individual predictions. Personal C07 Colab run pending.
+
+- [C07 notebook](notebooks/nsch/C07_NSCH_Interactive_Research_Dashboard.ipynb)
+- [C07 Streamlit dashboard](dashboards/nsch/README.md)
+- [C07 source verification](reports/nsch/c07/source_verification.json)
+- [C07 test results](reports/nsch/c07/test_results.json)
+
+No private faculty material, source microdata or person-level scores are committed. C08 next.
 
 ## Expanded research roadmap
 
