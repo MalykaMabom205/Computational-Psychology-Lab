@@ -11,7 +11,9 @@ python -m streamlit run streamlit_app.py
 Or from the repository root use `python -m pip install -r apps/unified/requirements.txt` and `python -m streamlit run apps/unified/streamlit_app.py`.
 
 ## Streamlit Community Cloud
-Select repository `MalykaMabom205/Computational-Psychology-Lab`, branch `main`, entrypoint `apps/unified/streamlit_app.py`. No secrets or database connections are needed. The public repository contains the entire pinned aggregate snapshot; the app does not download respondent records. A hosted URL is only available after a deployment succeeds.
+**[Open the live public dashboard](https://computational-psychology-lab.streamlit.app/)** — deployed and verified 28 December 2026. All seven live sections rendered, including data visualization, report library, methods and roadmap; public/searchable sharing was confirmed. Python 3.12.16 is the deployed runtime. Python 3.14 is not supported by the pinned Altair version; select Python 3.12 for a new deployment.
+
+Select repository `MalykaMabom205/Computational-Psychology-Lab`, branch `main`, entrypoint `apps/unified/streamlit_app.py`. No secrets or database connections are needed. The public repository contains the entire pinned aggregate snapshot; the app does not download respondent records.
 
 ## Verify locally
 ```sh
