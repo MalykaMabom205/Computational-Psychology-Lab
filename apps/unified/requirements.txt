@@ -1,4 +1,5 @@
 streamlit==1.48.1
-pandas==2.2.3
+pandas==2.2.3; python_version < "3.14"
+pandas==2.3.3; python_version >= "3.14"
 altair==5.5.0
 numpy>=1.26,<3
