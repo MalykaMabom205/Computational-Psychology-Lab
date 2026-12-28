@@ -198,7 +198,7 @@ All four notebook code cells executed; all 28 pinned aggregate source Git blob h
 - [Research report](reports/nhanes/b08/B08_NHANES_Research_Report.md)
 - [Source provenance and verification](reports/nhanes/b08/research_provenance.json)
 
-Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C07 executed.
+Upload the notebook to Colab and Run all to regenerate the PDF, Markdown, aggregate figures, provenance and report ZIP from the embedded verified snapshot. No credentials needed. No respondent records, predictions, model binaries or private faculty research are published. NHANES report pipeline complete; saved personal Colab B08 run independently verified (four cells, no errors, 28 hashes and report ZIP). OCEAN A01–A08 completed; NSCH C08 executed.
 
 ## Dataset C — National Survey of Children's Health (2023)
 
@@ -246,15 +246,21 @@ Personal C01 Colab run independently verified (seven cells, zero errors, source 
 - [C06 subgroup metrics](reports/nsch/c06/subgroup_metrics.csv)
 - [C06 feature ablation](reports/nsch/c06/feature_ablation.csv)
 
-**C07 executed:** five code cells rebuilt an offline aggregate Streamlit dashboard; 28 source Git blob hashes, cross-stage parity and suppression checks verified; 27 integration checks passed across seven sections and alternate controls; local Streamlit health endpoint returned OK. No external hosting or individual predictions. Personal C07 Colab run pending.
+**C07 Colab verified:** five code cells rebuilt an offline aggregate Streamlit dashboard; 28 source Git blob hashes, cross-stage parity and suppression checks verified; 27 integration checks passed across seven sections and alternate controls; local Streamlit health endpoint returned OK. No external hosting or individual predictions. Saved C07 Colab verified: five identical executed code cells, zero errors, all 27 checks and seven pages matched.
 
 - [C07 notebook](notebooks/nsch/C07_NSCH_Interactive_Research_Dashboard.ipynb)
 - [C07 Streamlit dashboard](dashboards/nsch/README.md)
 - [C07 source verification](reports/nsch/c07/source_verification.json)
 - [C07 test results](reports/nsch/c07/test_results.json)
 
-No private faculty material, source microdata or person-level scores are committed. C08 next.
+**C08 executed:** four code cells, 36 pinned aggregate source hashes, cross-stage validation, a six-page independent NSCH report and an eight-entry reproducibility ZIP. Personal C08 Colab run pending. All A01–A08, B01–B08 and C01–C08 notebooks developed and executed. No microdata estimation in C08; no external clinical validation.
+
+- [C08 notebook](notebooks/nsch/C08_NSCH_Research_Report_and_Reproducibility.ipynb)
+- [C08 report](reports/nsch/c08/C08_NSCH_Research_Report.md)
+- [C08 research provenance](reports/nsch/c08/research_provenance.json)
+
+Repository is public as requested; publish only disclosure-reviewed aggregate materials. No private faculty material, source microdata or person-level scores are committed. Unified dashboard next.
 
 ## Expanded research roadmap
 
-See [ROADMAP.md](ROADMAP.md) for the unified plan: OCEAN and NHANES executed; complete NSCH, then aggregate dashboard; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). Future datasets are planned only, with documented access and governance gates. Do not merge respondent records across studies.
+See [ROADMAP.md](ROADMAP.md) for the unified plan: OCEAN, NHANES and NSCH executed; unified aggregate dashboard next; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). Future datasets are planned only, with documented access and governance gates. Do not merge respondent records across studies.
