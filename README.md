@@ -2,6 +2,8 @@
 
 ## Unified Streamlit dashboard
 
+**[Launch the live public Streamlit dashboard](https://computational-psychology-lab.streamlit.app/)** — deployed on Streamlit Community Cloud and verified on 28 December 2026 (Python 3.12; all seven navigation sections rendered, charts and aggregate controls visible, public/searchable sharing confirmed).
+
 **[Explore the unified dashboard source and launch instructions](apps/unified/README.md)** — seven research sections spanning OCEAN, NHANES, NSCH, retrospective model validation and fairness, research report downloads, methods and provenance. 78 pinned aggregate sources; 83 automated integration checks passed. Start locally with `python -m streamlit run apps/unified/streamlit_app.py` after installing `apps/unified/requirements.txt`. No individual records or private research. The app is educational and does not provide clinical decisions.
 
 Independent portfolio research by Malyka Mabom. Computational psychometrics, behavioral statistics, reproducible data engineering, and responsible machine learning.
@@ -263,8 +265,8 @@ Personal C01 Colab run independently verified (seven cells, zero errors, source 
 - [C08 report](reports/nsch/c08/C08_NSCH_Research_Report.md)
 - [C08 research provenance](reports/nsch/c08/research_provenance.json)
 
-Repository is public as requested; publish only disclosure-reviewed aggregate materials. No private faculty material, source microdata or person-level scores are committed. Unified dashboard created and tested.
+Repository is public as requested; publish only disclosure-reviewed aggregate materials. No private faculty material, source microdata or person-level scores are committed. Unified dashboard deployed publicly and live navigation verified.
 
 ## Expanded research roadmap
 
-See [ROADMAP.md](ROADMAP.md) for the unified plan: OCEAN, NHANES and NSCH executed; unified aggregate dashboard created; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). Future datasets are planned only, with documented access and governance gates. Do not merge respondent records across studies.
+See [ROADMAP.md](ROADMAP.md) for the unified plan: OCEAN, NHANES and NSCH executed; unified aggregate dashboard deployed publicly; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). Future datasets are planned only, with documented access and governance gates. Do not merge respondent records across studies.
