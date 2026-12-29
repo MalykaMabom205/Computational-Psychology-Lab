@@ -1,0 +1,4 @@
+private_data/
+*.zip
+__pycache__/
+.env

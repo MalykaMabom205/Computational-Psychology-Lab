@@ -1,0 +1,77 @@
+{
+  "D01": {
+    "archive": "D01_ADHD200_Aggregate_Audit_Outputs.zip",
+    "members": {
+      "research_metadata.json": "309ec5c5cf9287bf643604e47f02eb8f8e9d272fd1e354cc7630a1a33075a251",
+      "source_manifest.csv": "b154244bb71550550863cab3ff33438003918f2f9740d4f53d88f1e979fc7633",
+      "imaging_inventory.csv": "5b6ba32a0e17d63c52610fad001331a0d3f3676495d11c93c712eb2d73ac5d1c",
+      "institution_diagnosis.csv": "6b73ee71bd2f08383b3af5525d30e5e8d50440f56eaff53bf3706601cd115e4b",
+      "missingness.csv": "cb1d8af616a3ccc93ab210693a631ff09ada29373281300adeaa57852d292a26"
+    }
+  },
+  "D02": {
+    "archive": "D02_ADHD200_Aggregate_Audit_Outputs.zip",
+    "members": {
+      "research_metadata.json": "3f4b1a48cd0218e8bf5f87eaa1129832dbc415b89ef2971ae31a3230eded6961",
+      "source_manifest.csv": "b154244bb71550550863cab3ff33438003918f2f9740d4f53d88f1e979fc7633",
+      "inventory_aggregate.csv": "5b6ba32a0e17d63c52610fad001331a0d3f3676495d11c93c712eb2d73ac5d1c",
+      "feature_governance.csv": "2d752b7cb0dfd645d558477b35f7676bc2813bb4b4295478a84f449bfa17f6e4",
+      "feature_availability.csv": "573ec637c00a0e1c7bd573069479cfb426659ee6f38d1af3001fe1ef58c057fe",
+      "fold_design.csv": "4c7dc0a615cf32e33b661c5152da2da63f0cabaa1afbd766b17d73cebeabf5d5"
+    }
+  },
+  "D03": {
+    "archive": "D03_ADHD200_Aggregate_Outputs.zip",
+    "members": {
+      "research_metadata.json": "bb3024479c164bbfb6b19e586d8f08392a6afb6a9f33ee64c497a36e3fff2450",
+      "source_manifest.csv": "b154244bb71550550863cab3ff33438003918f2f9740d4f53d88f1e979fc7633",
+      "subgroup_summary.csv": "4a8bb80b5fb61ab6f6bb0de3f7fc4d79da552b2ca30a052ffe931a84f367dac1",
+      "institution_summary.csv": "9a0fc69a4a351de016e827bb52887023217a2d4a5d51bf953ea08a012cd63398",
+      "missingness_cohort.csv": "410f29c4c25d9d4e5be2ab248664e48223fe8293a21134e46c9013a9e441e37e",
+      "mriqc_summary.csv": "523b91ebfeff8f7f7738a4124d671bdbbe1ae907bca35af80ced5ef9a4955668",
+      "mriqc_coverage.csv": "77f1b76bf23a7895d5be69920d47be2fc3a89427c5d092e3b39a8109e426a373",
+      "exploratory_tests.csv": "fd2275824fb7fa7c7e0551853e443464aed0296d0f7c7f864e454da05e08121b"
+    }
+  },
+  "D04": {
+    "archive": "D04_ADHD200_Aggregate_Outputs.zip",
+    "members": {
+      "research_metadata.json": "36676d79ae5d7e9e3d50e1b52a725933294caa21f59c959b18b6a12b3655659a",
+      "source_manifest.csv": "b154244bb71550550863cab3ff33438003918f2f9740d4f53d88f1e979fc7633",
+      "cohort_flow.csv": "1638c666b999c0d4b26ffc005abbe1e8d30263545381850e5a3cde4e8b5d87ff",
+      "primary_hypotheses.csv": "fdd0986d44f00d81c25efd1f3f7010d213eb24ad106d8c338f3e9ad4cae6ba77",
+      "sensitivity_estimates.csv": "60872d7d091fbf71fdcf02275f19dd8b128605387c97128dd9870061957d4329",
+      "adjustment_comparison.csv": "d5c09f87010d7cc74918534d4df477dcbd9d04a79a9d8b4eda7904a0b8490d6c",
+      "unknown_label_bounds.csv": "a1389832aeae0c1107fe856eddeed38cbbb86cf44108e862c3460d1ad80e4164"
+    }
+  },
+  "D05": {
+    "archive": "D05_ADHD200_Aggregate_Outputs.zip",
+    "members": {
+      "research_metadata.json": "ba34d0260c253715f7e7624b64524708ad4c0ee4cb1a704746c810dd9131695a",
+      "source_manifest.csv": "b154244bb71550550863cab3ff33438003918f2f9740d4f53d88f1e979fc7633",
+      "pooled_metrics.csv": "36631afbbbc2b5a55bbebee0941f3d5839874c4ddc95682ee665ad8914f7575e",
+      "macro_site_metrics.csv": "82f95be7e0f384a501e5fdf89fd1e14da3383c9fa1bd50c1af643eb36a0eda2b",
+      "calibration_bins.csv": "4052dc1839ff684063977b6b1c74ea61a2042ebf949191fe1aa30505affca4c2",
+      "fold_audit.csv": "739d55674f33c2bac184ebc443f23b89b990347bd026fc98fad3574e89788cd9",
+      "selection_audit.csv": "dde40dcd47d2e4f3913132e4bab95db5e282798e8f2ff850984a3afb41f313c8"
+    }
+  },
+  "D06": {
+    "archive": "D06_ADHD200_Aggregate_Outputs.zip",
+    "members": {
+      "research_metadata.json": "84d3626e3acd7e663a38e120fa553038203d4a9cfb817aa934d4baf79ea3fab9",
+      "source_manifest.csv": "b154244bb71550550863cab3ff33438003918f2f9740d4f53d88f1e979fc7633",
+      "d05_reproduced_metrics.csv": "386eb4c4bdb2763a737e28b1c81db5b3280a28adbdb48774de281c19550a2a85",
+      "d05_selection_audit.csv": "f3d31aa2d08448c542f782be20168cb34dac6ba5ac7ad828fbf796c9fefaf9e3",
+      "shap_summary.csv": "5c527bce6975bb916e3f12cd6e313cf55aaca350a9571bca53c3501b45989850",
+      "permutation_summary.csv": "4cc4d30d8369e270a8b61f355e36e647322f266d1edeedd4c7580cb21764ff02",
+      "subgroup_metrics.csv": "72262f2ca0d85edc3e787731e3fe1b7d559ce3858a54ce29f7eac9154f32920d",
+      "subgroup_calibration.csv": "ec44e3875782ad18f7b719b5502ee9a5b135c91d82bfc899f39c19c41d7c5f0e",
+      "fairness_gaps.csv": "b2c6d0a6dc66719d9497cda106ed7024c8df6b5e515c4b41e31b9fa26b5a8ae9",
+      "subtype_errors.csv": "06b69267c765d514d906c31d92f0e72519cc122ed7aca485771702822e5d03a4",
+      "ablation_metrics.csv": "af4d10a9075cd398ac166f97457d6abd7960ea780f72dd072efbfa5df27e7e59",
+      "xai_verification.csv": "6f6add81f85aa393d2bbefb14fa0145dd91a7e9b5c6aaa098580fb9c2d45ae12"
+    }
+  }
+}

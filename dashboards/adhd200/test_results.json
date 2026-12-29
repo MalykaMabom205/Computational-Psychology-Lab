@@ -1,0 +1,31 @@
+{
+  "passed": 17,
+  "checks": [
+    "public mode renders without private data",
+    "render: Research overview",
+    "render: Data quality & integration",
+    "alternate: Data quality & integration / Fold design",
+    "render: Neuroimaging quality",
+    "alternate: Neuroimaging quality / MRIQC measure",
+    "render: Statistical inference",
+    "alternate: Statistical inference / Sensitivity contrast",
+    "render: Cross-site machine learning",
+    "alternate: Cross-site machine learning / Evaluation cohort",
+    "alternate: Cross-site machine learning / Pooled metric",
+    "alternate: Cross-site machine learning / Calibration model",
+    "render: Explainability & fairness",
+    "alternate: Explainability & fairness / Audited model",
+    "alternate: Explainability & fairness / Subgroup dimension",
+    "render: Research governance",
+    "tampered snapshot hash rejected"
+  ],
+  "sections": [
+    "Research overview",
+    "Data quality & integration",
+    "Neuroimaging quality",
+    "Statistical inference",
+    "Cross-site machine learning",
+    "Explainability & fairness",
+    "Research governance"
+  ]
+}
