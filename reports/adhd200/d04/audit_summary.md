@@ -1,0 +1,7 @@
+# D04 — site-aware regression and statistical inference
+
+Executed December 28, 2026 (US Central time), Python 3.12.16. All 12 code cells passed; 19 phenotype hashes, 10 raw MRI listing hashes and D03 MRIQC derivative listing hash verified against live INDI. D03 Git blob matched. Two a priori contrasts in age and source-recorded sex; primary site-adjusted logistic fit validated with independent IRLS (coefficient agreement within 1e-8), rank, score, information and nested-model checks. Holm correction over two primary LRTs. Same-cohort crude/mutual/site adjustment, HC3 sensitivity and 22 exploratory sensitivity estimates including leave-institution-out, subtype comparison, age restriction, legacy test exclusion and MRIQC availability selection. Quadratic age sensitivity and missing-label composition bounds. No MRI voxels or derivative contents downloaded; imaging biomarkers deferred. Private 16-entry aggregate ZIP passed integrity checks.
+
+Model-based conditional associations only. Few sites, no cluster-robust inference, no clinical, predictive or population claims. No participant-level records, coefficients for sites, models, outputs or prospective faculty research materials committed. Personal Colab execution pending. All existing studies retained.
+
+[Notebook](../../../notebooks/adhd200/D04_ADHD200_Site_Aware_Regression_and_Statistical_Inference.ipynb) | [Official ADHD-200 source](https://fcon_1000.projects.nitrc.org/indi/adhd200/)
