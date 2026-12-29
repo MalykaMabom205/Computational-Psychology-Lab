@@ -267,6 +267,14 @@ Personal C01 Colab run independently verified (seven cells, zero errors, source 
 
 Repository is public as requested; publish only disclosure-reviewed aggregate materials. No private faculty material, source microdata or person-level scores are committed. Unified dashboard deployed publicly and live navigation verified.
 
+## Dataset D — ADHD-200 (D01 executed)
+
+Official INDI RawDataBIDS acquisition and metadata audit: all seven code cells executed on the live archive; 19 pinned phenotypic files, 1,062 BIDS source rows, 961 unique site-qualified IDs, 100 exact duplicates, one conflicting ID group quarantined, 960 retained. Ten site/protocol folders, 961 structural and 1,402 resting BOLD files listed; no MRI contents downloaded. Historical test membership unresolved; no modeling or diagnosis claims. Non-commercial research only; the full aggregate ZIP remains local pending publication and disclosure review. Personal Colab run pending.
+
+- [D01 notebook](notebooks/adhd200/D01_ADHD200_Data_Acquisition_and_Audit.ipynb)
+- [D01 audit and limitations](reports/adhd200/d01/audit_summary.md)
+- [Official ADHD-200 source](https://fcon_1000.projects.nitrc.org/indi/adhd200/)
+
 ## Expanded research roadmap
 
-See [ROADMAP.md](ROADMAP.md) for the unified plan: OCEAN, NHANES and NSCH executed; unified aggregate dashboard deployed publicly; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). Future datasets are planned only, with documented access and governance gates. Do not merge respondent records across studies.
+See [ROADMAP.md](ROADMAP.md) for the unified plan: OCEAN, NHANES and NSCH executed; unified aggregate dashboard deployed publicly; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). D01 executed; ABCD and MIMIC-IV remain planned only, with documented access and governance gates. Do not merge respondent records across studies.
