@@ -267,7 +267,7 @@ Personal C01 Colab run independently verified (seven cells, zero errors, source 
 
 Repository is public as requested; publish only disclosure-reviewed aggregate materials. No private faculty material, source microdata or person-level scores are committed. Unified dashboard deployed publicly and live navigation verified.
 
-## Dataset D — ADHD-200 (D01–D02 executed)
+## Dataset D — ADHD-200 (D01–D03 executed)
 
 Official INDI RawDataBIDS acquisition and metadata audit: all seven code cells executed on the live archive; 19 pinned phenotypic files, 1,062 BIDS source rows, 961 unique site-qualified IDs, 100 exact duplicates, one conflicting ID group quarantined, 960 retained. Ten site/protocol folders, 961 structural and 1,402 resting BOLD files listed; no MRI contents downloaded. Historical test membership unresolved; no modeling or diagnosis claims. Non-commercial research only; the full aggregate ZIP remains local pending publication and disclosure review. Personal Colab run pending.
 
@@ -283,6 +283,13 @@ All ten code cells ran against official INDI S3 sources; 19 phenotypic and 10 im
 - [D02 audit](reports/adhd200/d02/audit_summary.md)
 - [SQL schema](reports/adhd200/d02/schema.sql) and [aggregate queries](reports/adhd200/d02/aggregate_queries.sql)
 
+### D03 — Statistical EDA, site effects and neuroimaging quality features (executed)
+
+All 11 code cells passed on live official INDI data; 29 D01/D02 source hashes verified. Six exploratory tests with Holm correction, stratified permutation tests, subtype summaries and structural/coded missingness sensitivity. Official MRIQC BOLD derivative matching and deterministic, phenotype-blind sample; seven quality/acquisition fields verified. Private 16-entry ZIP verified. No voxel data, clinical biomarkers, model training or participant-level exports; personal Colab run pending.
+
+- [D03 notebook](notebooks/adhd200/D03_ADHD200_Statistical_EDA_and_Neuroimaging_Features.ipynb)
+- [D03 audit](reports/adhd200/d03/audit_summary.md)
+
 ## Expanded research roadmap
 
-See [ROADMAP.md](ROADMAP.md) for the unified plan: OCEAN, NHANES and NSCH executed; unified aggregate dashboard deployed publicly; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). D01–D02 executed; ABCD and MIMIC-IV remain planned only, with documented access and governance gates. Do not merge respondent records across studies.
+See [ROADMAP.md](ROADMAP.md) for the unified plan: OCEAN, NHANES and NSCH executed; unified aggregate dashboard deployed publicly; D ADHD-200, E ABCD Study (controlled access via NIH Brain Development Cohorts Data Hub), and F MIMIC-IV (credentialed, separate healthcare research branch). D01–D03 executed; ABCD and MIMIC-IV remain planned only, with documented access and governance gates. Do not merge respondent records across studies.
