@@ -11,7 +11,7 @@ Independent portfolio by Malyka Mabom | 28 December 2026
 
 | Branch | Dataset and research opportunity | Access gate | Proposed first stage |
 |---|---|---|---|
-| D | ADHD-200 — phenotypic and neuroimaging features, site effects and classification validation | INDI/NITRC; review current source terms and registration requirements; non-commercial research restrictions | D01–D07 executed; D08 report and reproducibility next |
+| D | ADHD-200 — phenotypic and neuroimaging features, site effects and classification validation | INDI/NITRC; review current source terms and registration requirements; non-commercial research restrictions | D01–D08 executed; private report and reproducibility package verified |
 | E | ABCD Study — longitudinal cognition, behavioral and mental health development | NIH Brain Development Cohorts Data Hub; application and approved institutional/controlled access, terms and secure environment before downloading | E01 access and protocol readiness; longitudinal visit schema and participant/family-aware modeling plan |
 | F | MIMIC-IV — hospital readmission and healthcare outcomes | PhysioNet credentialing, required training and signed DUA; authorized computing only | F01 access and cohort/outcome specification; distinct healthcare branch with patient-disjoint splits, temporal leakage checks and documented censoring |
 
